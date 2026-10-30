@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#13142e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="description" content="CC 刷題星球：廣域網路與計算機概論 75 題隨機練習，必考題標記、即時批改與錯題解析。電腦手機都能刷題。">
+  <title>CC 刷題星球｜75 題知識冒險</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="questions.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <audio id="bgMusic" src="assets/water-fluid.mp3" preload="none" loop playsinline></audio>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="brandHome" type="button" aria-label="返回首頁">
+        <span class="brand-mark">✦</span><span>CC <b>刷題星球</b></span>
+      </button>
+      <div class="topbar-right">
+        <span class="header-caption" id="headerCaption">你的知識冒險基地</span>
+        <div class="music-settings">
+          <button type="button" id="musicToggle" class="music-btn" aria-pressed="false" title="播放／暫停背景音樂">♪ <span id="musicLabel">播放音樂</span></button>
+          <input type="range" id="volumeControl" min="0" max="70" step="5" value="30" aria-label="音樂音量" title="調整音量">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="homeView" class="view home-view active" aria-labelledby="heroTitle">
+      <div class="hero-wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> CC STUDY MISSION · LEVEL UP</div>
+          <h1 id="heroTitle">讓知識變成<br><span class="text-gradient">你的超能力！</span></h1>
+          <p class="hero-subtitle">歡迎登陸 <strong>CC 刷題星球</strong>。今天不只是考試練習，而是一場找出弱點、累積實力的星際冒險。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-xl" id="startExplore" type="button">🚀 啟動知識冒險 <span class="btn-arrow">→</span></button>
+            <button class="btn btn-ghost" id="continueBtn" type="button" hidden>↪ 繼續上次進度</button>
+          </div>
+          <div class="quick-stats"><span>✦ 2 大科目</span><span>✦ 各 75 題</span><span>✦ 隨機題序</span><span>✦ 即時解析</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+          <button id="planetButton" type="button" class="planet-button" aria-label="點擊知識星球獲得鼓勵">
+            <span class="planet-halo"></span><span class="planet-body"><span class="planet-shine"></span><span class="planet-crater crater-a"></span><span class="planet-crater crater-b"></span><span class="planet-face"><span>•ᴗ•</span></span></span>
+          </button>
+          <span class="orbit-bubble bubble-one" aria-hidden="true">75<br><small>題</small></span>
+          <span class="orbit-bubble bubble-two" aria-hidden="true">✎<small>練習</small></span>
+          <span class="orbit-bubble bubble-three" aria-hidden="true">★<small>升級</small></span>
+          <div class="planet-note" id="planetNote" aria-live="polite">點點星球，收集一點勇氣 ✨</div>
+        </div>
+      </div>
+      <div class="feature-strip">
+        <div><span class="feature-emoji">🎲</span><strong>題目雙重洗牌</strong><small>題序、選項每次都不同</small></div>
+        <div><span class="feature-emoji">🧠</span><strong>不怕答錯</strong><small>錯題附解析，學會才重要</small></div>
+        <div><span class="feature-emoji">📱</span><strong>隨時隨地</strong><small>電腦、手機輕鬆刷題</small></div>
+      </div>
+    </section>
+
+    <section id="subjectsView" class="view subjects-view" aria-labelledby="subjectsTitle">
+      <div class="content-wrap">
+        <button class="back-link" id="subjectsBack" type="button">← 返回冒險首頁</button>
+        <div class="section-heading"><span class="eyebrow dark-eyebrow">CHOOSE YOUR GALAXY</span><h2 id="subjectsTitle">選一座知識星系，出發！</h2><p>每科 75 題 · 自動混合題目與選項，模擬真正考試的感覺。</p></div>
+        <div class="subject-grid">
+          <button class="subject-card network-card" type="button" data-start="network">
+            <span class="subject-illustration" aria-hidden="true">🌐</span>
+            <span class="subject-label">GALAXY 01</span>
+            <strong>廣域網路</strong>
+            <span class="subject-desc">Ch01～Ch06｜網路概念、資料通訊、網路設備、區域網路、廣域網路及無線通訊</span>
+            <span class="subject-pills"><span>75 題</span><span>前 25 題 ※必考</span></span>
+            <span class="subject-cta">開始挑戰 <span>↗</span></span>
+            <span class="personal-best" id="networkBest"></span>
+          </button>
+          <button class="subject-card cpu-card" type="button" data-start="computer">
+            <span class="subject-illustration" aria-hidden="true">💻</span>
+            <span class="subject-label">GALAXY 02</span>
+            <strong>計算機概論</strong>
+            <span class="subject-desc">計算機組織 × RISC-V｜CPU、效能、二進位、暫存器、記憶體與組合語言</span>
+            <span class="subject-pills"><span>75 題</span><span>公式與程式題</span></span>
+            <span class="subject-cta">開始挑戰 <span>↗</span></span>
+            <span class="personal-best" id="computerBest"></span>
+          </button>
+        </div>
+        <div class="hint-card"><span>💡</span><p>答題過程會自動儲存在這台裝置的瀏覽器。中途離開，也能回首頁繼續。網路課原題庫有兩題答案疑義，沿用原題庫答案計分，並於解析特別註明。</p></div>
+      </div>
+    </section>
+
+    <section id="quizView" class="view quiz-view" aria-labelledby="quizTitle">
+      <div class="quiz-banner">
+        <div class="quiz-banner-inner">
+          <div class="quiz-top-actions">
+            <button class="back-link back-link-light" id="backSubjects" type="button">← 返回選科目</button>
+            <button class="restart-link" id="restartTop" type="button">⟳ 重新隨機刷題</button>
+          </div>
+          <div class="quiz-banner-row">
+            <div><span class="eyebrow">YOUR QUIZ ADVENTURE</span><h2 id="quizTitle">廣域網路 · 75 題挑戰</h2><p id="quizSubtitle">一道一道累積實力，提交後馬上知道成果！</p></div>
+            <div class="quiz-progress-card"><b id="progressNumber">0<small> / 75</small></b><span id="progressStatus">已作答</span><div class="meter"><span id="progressBar"></span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="quiz-layout">
+        <aside class="quiz-sidebar" aria-label="答題導覽">
+          <div class="sidebar-card">
+            <div class="sidebar-head"><strong id="navigatorTitle">答題導航</strong><span>75 格</span></div>
+            <p class="sidebar-description" id="navigatorHint">點擊題號，快速跳到題目。</p>
+            <div id="numberGrid" class="number-grid"></div>
+            <div class="legend" id="navigatorLegend"><span><i class="legend-dot answered"></i>已作答</span><span><i class="legend-dot unanswered"></i>未作答</span></div>
+            <button id="jumpUnanswered" type="button" class="sidebar-action">↓ 找下一題未答</button>
+          </div>
+        </aside>
+        <div class="quiz-content">
+          <div id="scoreBoard" class="score-board" hidden aria-live="polite"></div>
+          <div class="question-intro" id="questionIntro"><strong>準備好就開始吧！</strong><span>選好答案後往下作答；提交前不會透露正解。</span></div>
+          <form id="quizForm" autocomplete="off">
+            <div id="questionList" class="question-list"></div>
+            <div id="submitArea" class="submit-area">
+              <div class="submit-icon">🏁</div>
+              <h3>準備好交出你的冒險成果了嗎？</h3>
+              <p id="submitHint">還有 75 題尚未作答。未作答會計為錯誤。</p>
+              <button type="submit" class="btn btn-primary btn-xl submit-btn">📨 提交答案 · 立即批改</button>
+              <small>提交後會鎖定本次答案，並公布答對、答錯與各題解析。</small>
+            </div>
+          </form>
+          <div id="afterActions" class="after-actions" hidden>
+            <button type="button" id="reviewWrong" class="btn btn-outline">↘ 查看第一題錯題</button>
+            <button type="button" id="restartBottom" class="btn btn-primary">⟳ 重新隨機刷題</button>
+            <button type="button" id="backSubjectsBottom" class="btn btn-outline">← 返回選科目</button>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="mobile-nav-trigger" id="mobileNavTrigger" aria-expanded="false" aria-controls="mobileNavigator"><span>▦ 題號導覽</span><b id="mobileNavSummary">0 / 75</b></button>
+      <div id="mobileNavigator" class="mobile-navigator" hidden>
+        <div class="nav-overlay" id="mobileNavOverlay"></div>
+        <div class="nav-sheet" role="dialog" aria-modal="true" aria-labelledby="mobileNavTitle">
+          <div class="nav-sheet-head"><div><small>QUESTION MAP</small><h3 id="mobileNavTitle">75 題快速導覽</h3></div><button type="button" id="mobileNavClose" class="close-nav" aria-label="關閉答題導覽">×</button></div>
+          <p class="nav-sheet-hint" id="mobileNavHint">點選題號即能跳轉。</p>
+          <div id="mobileNumberGrid" class="number-grid mobile-number-grid"></div>
+          <div id="mobileLegend" class="legend"><span><i class="legend-dot answered"></i>已作答</span><span><i class="legend-dot unanswered"></i>未作答</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>✦ CC 刷題星球 · 用練習累積超能力</span><span>背景音樂：Water Fluid【水的流動】 · Free Music Studio 免費音樂庫</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

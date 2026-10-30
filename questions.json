@@ -1,0 +1,2708 @@
+{
+  "network": [
+    {
+      "id": "wan-01",
+      "sourceNo": 1,
+      "originalNo": 1,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-1",
+      "question": "下列何者不是網路的正常用途？",
+      "options": [
+        "資安疑慮",
+        "訊息交換",
+        "雲端運算",
+        "資源分享"
+      ],
+      "answer": 0,
+      "explanation": "網路的用途包括訊息交換、雲端運算與資源分享；「資安疑慮」是使用網路時可能面臨的風險，不是用途。",
+      "disputed": false
+    },
+    {
+      "id": "wan-02",
+      "sourceNo": 2,
+      "originalNo": 3,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-2",
+      "question": "連接跨國企業各分公司的網路屬於哪種類型？",
+      "options": [
+        "區域網路",
+        "都會網路",
+        "網際網路",
+        "廣域網路"
+      ],
+      "answer": 3,
+      "explanation": "WAN（廣域網路）可跨城市、國家連接分公司；LAN 著重局部區域，MAN 著重都會範圍。",
+      "disputed": false
+    },
+    {
+      "id": "wan-03",
+      "sourceNo": 3,
+      "originalNo": 5,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "在網路 OSI 模型中，瀏覽器（如 Chrome）軟體應該屬於哪一層？",
+      "options": [
+        "會議層",
+        "表達層",
+        "應用層",
+        "傳輸層"
+      ],
+      "answer": 2,
+      "explanation": "瀏覽器提供使用者操作網路應用服務，題目依其功能分類為應用層（第 7 層）；HTTP 也是應用層協定。",
+      "disputed": false
+    },
+    {
+      "id": "wan-04",
+      "sourceNo": 4,
+      "originalNo": 7,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "在網路 OSI 模型中，何者不屬於應用層？",
+      "options": [
+        "RS-232",
+        "HTTP",
+        "POP",
+        "FTP"
+      ],
+      "answer": 0,
+      "explanation": "RS-232 屬實體介面的通訊規範；HTTP、POP、FTP 均是應用層協定。",
+      "disputed": false
+    },
+    {
+      "id": "wan-05",
+      "sourceNo": 5,
+      "originalNo": 9,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "在網路 OSI 模型中，共分有幾個層次？",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "OSI 從上至下：應用、表達、會議、傳輸、網路、資料連結、實體，共 7 層。",
+      "disputed": false
+    },
+    {
+      "id": "wan-06",
+      "sourceNo": 6,
+      "originalNo": 11,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-6",
+      "question": "在 TCP/IP 模型中，哪個層次負責路由工作？",
+      "options": [
+        "應用層",
+        "網路層",
+        "傳輸層",
+        "連結層"
+      ],
+      "answer": 1,
+      "explanation": "網路層負責邏輯定址、路由與將封包轉送到目的網路。",
+      "disputed": false
+    },
+    {
+      "id": "wan-07",
+      "sourceNo": 7,
+      "originalNo": 13,
+      "must": true,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-3",
+      "question": "何者為位元傳輸單位？",
+      "options": [
+        "boud（鮑）",
+        "MB",
+        "Hz",
+        "bps"
+      ],
+      "answer": 3,
+      "explanation": "bps 是 bit per second（每秒位元數）；baud（鮑）是符號率、Hz 是頻率、MB 是容量。原題 boud 應為 baud。",
+      "disputed": false
+    },
+    {
+      "id": "wan-08",
+      "sourceNo": 8,
+      "originalNo": 15,
+      "must": true,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-3",
+      "question": "100 赫茲表示每個周期的時間為幾秒？",
+      "options": [
+        "100",
+        "1",
+        "0.1",
+        "0.01"
+      ],
+      "answer": 3,
+      "explanation": "頻率 f＝100 Hz，週期 T＝1/f＝1/100＝0.01 秒。",
+      "disputed": false
+    },
+    {
+      "id": "wan-09",
+      "sourceNo": 9,
+      "originalNo": 17,
+      "must": true,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-4-3",
+      "question": "PCM 屬於哪種轉換？",
+      "options": [
+        "類比轉數位",
+        "類比轉類比",
+        "數位轉數位",
+        "數位轉類比"
+      ],
+      "answer": 0,
+      "explanation": "PCM（脈波編碼調變）將類比訊號取樣、量化並編碼為數位資料。",
+      "disputed": false
+    },
+    {
+      "id": "wan-10",
+      "sourceNo": 10,
+      "originalNo": 19,
+      "must": true,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-5",
+      "question": "哪種訊號傳輸模式可以同時做雙向傳送？",
+      "options": [
+        "單工",
+        "半雙工",
+        "全雙工",
+        "以上皆是"
+      ],
+      "answer": 2,
+      "explanation": "全雙工可同一時間雙向傳送；半雙工雖可雙向，但不能同時；單工僅單向。",
+      "disputed": false
+    },
+    {
+      "id": "wan-11",
+      "sourceNo": 11,
+      "originalNo": 21,
+      "must": true,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-3",
+      "question": "信號的最高頻率為 1MHz，最低為 100KHz，頻寬為多少？",
+      "options": [
+        "99KHz",
+        "900KHz",
+        "990KHz",
+        "0.09MKHz"
+      ],
+      "answer": 1,
+      "explanation": "頻寬 B＝最高頻率－最低頻率；1 MHz＝1000 kHz，故 1000－100＝900 kHz。",
+      "disputed": false
+    },
+    {
+      "id": "wan-12",
+      "sourceNo": 12,
+      "originalNo": 23,
+      "must": true,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-2",
+      "question": "何者不是雙絞線的特性？",
+      "options": [
+        "訊號能穿透牆壁",
+        "安裝簡單",
+        "傳輸距離 100 公尺以下",
+        "易受到電磁干擾"
+      ],
+      "answer": 0,
+      "explanation": "雙絞線是有線導向媒介，訊號沿銅線傳送，不是以無線電波穿透牆壁；雙絞線相對容易受到電磁干擾。",
+      "disputed": false
+    },
+    {
+      "id": "wan-13",
+      "sourceNo": 13,
+      "originalNo": 25,
+      "must": true,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-3-6",
+      "question": "廣域網路中，何種設備可以找出封包最佳路徑？",
+      "options": [
+        "路由器",
+        "橋接器",
+        "中繼器",
+        "閘道器"
+      ],
+      "answer": 0,
+      "explanation": "路由器依網路層位址與路由資訊選擇封包轉送路徑。",
+      "disputed": false
+    },
+    {
+      "id": "wan-14",
+      "sourceNo": 14,
+      "originalNo": 27,
+      "must": true,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-2-6",
+      "question": "紅外線傳輸的特點為何？",
+      "options": [
+        "受到電磁干擾",
+        "可傳距離達數公里",
+        "傳輸速度達數 Gbps",
+        "易受障礙物阻隔"
+      ],
+      "answer": 3,
+      "explanation": "紅外線通常適用短距離傳送，容易受到牆面、遮蔽物阻隔。",
+      "disputed": false
+    },
+    {
+      "id": "wan-15",
+      "sourceNo": 15,
+      "originalNo": 29,
+      "must": true,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-3-6",
+      "question": "有關路由器何者正確？",
+      "options": [
+        "屬於 OSI 第六層設備",
+        "會轉換通訊協定",
+        "無法阻隔封包",
+        "會辨認訊框的實體位置"
+      ],
+      "answer": 3,
+      "explanation": "【原題答案疑義】原題標 D；但路由器通常為 OSI 第 3 層設備，主要依 IP 等邏輯位址轉送封包；訊框實體位址（MAC）屬第 2 層議題。A、B、C 也不構成普遍正確陳述，因此依標準概念這題缺乏明確正確選項。請保留原答案供核對，但不要將 D 當成通則。",
+      "disputed": true
+    },
+    {
+      "id": "wan-16",
+      "sourceNo": 16,
+      "originalNo": 31,
+      "must": true,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-2",
+      "question": "何者不屬於廣域網路的實體層傳輸規範？",
+      "options": [
+        "ATM",
+        "SONET",
+        "SDH",
+        "T-Carrier"
+      ],
+      "answer": 0,
+      "explanation": "講義將 T-Carrier、SONET/SDH 列為 WAN 實體層規範；ATM 歸於另一種資料傳輸／封裝技術，而非該分類的實體層規範。",
+      "disputed": false
+    },
+    {
+      "id": "wan-17",
+      "sourceNo": 17,
+      "originalNo": 33,
+      "must": true,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-2-2",
+      "question": "廣域網路中有關 SONET/SDH 何者錯誤？",
+      "options": [
+        "SDH 為國際標準",
+        "SONET 為北美標準",
+        "屬於光纖介面傳輸",
+        "屬於同軸電纜介面傳輸"
+      ],
+      "answer": 3,
+      "explanation": "講義說明 SONET/SDH 是同步光纖傳輸體系；SONET 為北美標準、SDH 為國際標準。",
+      "disputed": false
+    },
+    {
+      "id": "wan-18",
+      "sourceNo": 18,
+      "originalNo": 35,
+      "must": true,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-4",
+      "question": "廣域網路中有關 Frame Relay 何者錯誤？",
+      "options": [
+        "訊框包含檢查位元",
+        "可以進行語音通訊",
+        "連線品質可擬專線",
+        "屬於封包網路交換"
+      ],
+      "answer": 0,
+      "explanation": "【原題答案疑義】原題標 A；但 Frame Relay 訊框實際上可包含 FCS（訊框檢查序列）作錯誤偵測，故 A「包含檢查位元」不是明確錯誤。講義也將 Frame Relay 歸入封包／虛擬電路技術。此題需以授課老師說明為準，不宜當作標準的單一正解題。",
+      "disputed": true
+    },
+    {
+      "id": "wan-19",
+      "sourceNo": 19,
+      "originalNo": 37,
+      "must": true,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-10",
+      "question": "有關無線電視寬頻上網何者錯誤？",
+      "options": [
+        "用戶可以獨享頻寬",
+        "雙向傳輸",
+        "上行與下行頻寬不同",
+        "使用同軸電纜"
+      ],
+      "answer": 0,
+      "explanation": "按題意應指「有線電視寬頻上網」：同一區域使用者共享網路頻寬，非每位使用者完全獨享；可提供上下行傳輸，常用同軸電纜。原題「無線電視」疑為用詞誤植。",
+      "disputed": false
+    },
+    {
+      "id": "wan-20",
+      "sourceNo": 20,
+      "originalNo": 39,
+      "must": true,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-5",
+      "question": "廣域網路中何者適用於車聯網與物聯網？",
+      "options": [
+        "2G",
+        "5G",
+        "衛星通訊",
+        "802.11"
+      ],
+      "answer": 1,
+      "explanation": "依題庫所列選項，5G 具備支援大量連結與行動通訊等能力，適合車聯網、物聯網情境。",
+      "disputed": false
+    },
+    {
+      "id": "wan-21",
+      "sourceNo": 21,
+      "originalNo": 41,
+      "must": true,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-6",
+      "question": "廣域網路中何者是低軌道衛星（LEO）的應用？",
+      "options": [
+        "實況轉播",
+        "GPS",
+        "SpaceX 星鏈",
+        "同步氣象衛星"
+      ],
+      "answer": 2,
+      "explanation": "星鏈（Starlink）以低軌衛星群提供通訊；題庫將其列為 LEO 代表應用。",
+      "disputed": false
+    },
+    {
+      "id": "wan-22",
+      "sourceNo": 22,
+      "originalNo": 43,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5（HTTP 類協定）",
+      "question": "URL 開頭中 https:// 是甚麼？",
+      "options": [
+        "瀏覽器版本",
+        "固定標頭",
+        "HTML 網頁",
+        "通訊協定"
+      ],
+      "answer": 3,
+      "explanation": "https 是 URL 的 scheme（協定／配置方式），表示透過 HTTPS 存取資源；不是 HTML 頁面名稱。",
+      "disputed": false
+    },
+    {
+      "id": "wan-23",
+      "sourceNo": 23,
+      "originalNo": 45,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "全球資訊網採用哪種通信協定？",
+      "options": [
+        "TCP/IP",
+        "FTP",
+        "HTTP",
+        "SNMP"
+      ],
+      "answer": 2,
+      "explanation": "題目問 WWW 瀏覽網頁常用的應用層協定，故選 HTTP；底層網路仍可使用 TCP/IP 協定組。",
+      "disputed": false
+    },
+    {
+      "id": "wan-24",
+      "sourceNo": 24,
+      "originalNo": 47,
+      "must": true,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-6（網路應用延伸）",
+      "question": "廣域網路中何者用於解釋網域名稱？",
+      "options": [
+        "DNS",
+        "IP",
+        "SSL",
+        "TCP"
+      ],
+      "answer": 0,
+      "explanation": "DNS（網域名稱系統）負責將網域名稱解析成相關網路資訊，例如 IP 位址。",
+      "disputed": false
+    },
+    {
+      "id": "wan-25",
+      "sourceNo": 25,
+      "originalNo": 49,
+      "must": true,
+      "chapter": "原題庫",
+      "source": "原題庫延伸（網頁技術）",
+      "question": "何者不在伺服端執行？",
+      "options": [
+        "ASP.NET",
+        "JavaScript",
+        "PHP",
+        "JSP"
+      ],
+      "answer": 1,
+      "explanation": "按傳統網頁技術分類，瀏覽器端執行 JavaScript，ASP.NET、PHP、JSP 屬伺服端；但現代 JavaScript 也可在 Node.js 等伺服器環境執行，須留意題目年代與教學脈絡。",
+      "disputed": false
+    },
+    {
+      "id": "wan-26",
+      "sourceNo": 26,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-4",
+      "question": "制定通訊協定時，下列哪一項不屬於課本列出的三個基本元素？",
+      "options": [
+        "語法（Syntax）",
+        "售價（Price）",
+        "語意（Semantics）",
+        "定時（Timing）"
+      ],
+      "answer": 1,
+      "explanation": "通訊協定三元素為語法、語意、定時。售價屬產品商務條件，不是協定基本構成。",
+      "disputed": false
+    },
+    {
+      "id": "wan-27",
+      "sourceNo": 27,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-3",
+      "question": "公司把帳號管理與共用檔案集中在一台伺服器，使用者由個人電腦登入取用。此為哪種網路運作方式？",
+      "options": [
+        "對等式網路",
+        "混合式拓樸",
+        "主從式網路",
+        "匯流排網路"
+      ],
+      "answer": 2,
+      "explanation": "主從式（Client-Server）由伺服端集中提供服務；個人電腦作為用戶端存取。",
+      "disputed": false
+    },
+    {
+      "id": "wan-28",
+      "sourceNo": 28,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-3",
+      "question": "數部電腦不設專屬伺服器，彼此可同時分享資料並取用別台電腦資源，最接近哪種網路？",
+      "options": [
+        "對等式網路",
+        "主從式網路",
+        "廣域網路",
+        "交換式電路"
+      ],
+      "answer": 0,
+      "explanation": "對等式（Peer-to-Peer）中節點可彼此分享資源，沒有必要由單一專用伺服器集中處理。",
+      "disputed": false
+    },
+    {
+      "id": "wan-29",
+      "sourceNo": 29,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-4",
+      "question": "OSI 參考模型相關的國際標準化組織，在下列選項中是哪一個？",
+      "options": [
+        "FTP",
+        "HTML",
+        "ARP",
+        "ISO"
+      ],
+      "answer": 3,
+      "explanation": "ISO 是 International Organization for Standardization；FTP、HTML、ARP 均不是國際標準化組織名稱。",
+      "disputed": false
+    },
+    {
+      "id": "wan-30",
+      "sourceNo": 30,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "OSI 第六層的主要工作包含加密與解密、資料格式轉換，這一層稱為何者？",
+      "options": [
+        "表達層",
+        "資料連結層",
+        "網路層",
+        "實體層"
+      ],
+      "answer": 0,
+      "explanation": "表達層（Presentation）處理資料表示形式、編碼、壓縮及加密解密。",
+      "disputed": false
+    },
+    {
+      "id": "wan-31",
+      "sourceNo": 31,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "OSI 模型中，建立、維護及結束應用程式對話工作主要歸在哪一層？",
+      "options": [
+        "傳輸層",
+        "會議層",
+        "網路層",
+        "實體層"
+      ],
+      "answer": 1,
+      "explanation": "會議層（Session）管理通訊雙方的會話建立、維護與結束。",
+      "disputed": false
+    },
+    {
+      "id": "wan-32",
+      "sourceNo": 32,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "下列何者較直接屬於 OSI 傳輸層的工作？",
+      "options": [
+        "電纜規格選擇",
+        "MAC 實體定址",
+        "路由表運算",
+        "資料區段排序與流量控制"
+      ],
+      "answer": 3,
+      "explanation": "傳輸層負責區段排序、流量及錯誤控制；路由在網路層，MAC 定址在資料連結層。",
+      "disputed": false
+    },
+    {
+      "id": "wan-33",
+      "sourceNo": 33,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-5",
+      "question": "OSI 模型中，訊框（Frame）處理與實體位址（MAC Address）通常屬於哪一層？",
+      "options": [
+        "會議層",
+        "資料連結層",
+        "應用層",
+        "表達層"
+      ],
+      "answer": 1,
+      "explanation": "資料連結層處理訊框、實體定址及媒介存取控制；這也可和原題庫路由器爭議題交叉比對。",
+      "disputed": false
+    },
+    {
+      "id": "wan-34",
+      "sourceNo": 34,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch01",
+      "source": "Ch01 §1-6",
+      "question": "TCP/IP 參考模型中，負責與網路卡等底層硬體進行資料傳送的層次為何？",
+      "options": [
+        "應用層",
+        "傳輸層",
+        "連結層",
+        "網路層"
+      ],
+      "answer": 2,
+      "explanation": "講義把 TCP/IP 連結層（Link）描述為負責與硬體溝通。",
+      "disputed": false
+    },
+    {
+      "id": "wan-35",
+      "sourceNo": 35,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-1",
+      "question": "在資料通訊系統中，使用者電腦等資料來源或接收端設備，通常稱為何者？",
+      "options": [
+        "DTE",
+        "DSE",
+        "DNS",
+        "VLAN"
+      ],
+      "answer": 0,
+      "explanation": "DTE（Data Terminal Equipment）為資料終端設備；DSE 為資料交換設備。",
+      "disputed": false
+    },
+    {
+      "id": "wan-36",
+      "sourceNo": 36,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-2",
+      "question": "文字與影片屬於要傳送的「資料」，而電流、光波或電磁波屬於可載送資料的甚麼？",
+      "options": [
+        "頻寬",
+        "網域",
+        "拓樸",
+        "訊號"
+      ],
+      "answer": 3,
+      "explanation": "資料是資訊內容，訊號是實際承載資料傳送的物理表現，例如電、光、電磁波。",
+      "disputed": false
+    },
+    {
+      "id": "wan-37",
+      "sourceNo": 37,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-3",
+      "question": "下列何者最符合類比訊號的特性？",
+      "options": [
+        "只能代表 0 與 1",
+        "數值必定只有兩階",
+        "訊號變化為連續形式",
+        "只能用光纖傳送"
+      ],
+      "answer": 2,
+      "explanation": "類比訊號以連續形式變化；數位訊號則使用離散狀態表示資訊。",
+      "disputed": false
+    },
+    {
+      "id": "wan-38",
+      "sourceNo": 38,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-4-2",
+      "question": "數位資料調變成類比訊號時，若改變載波「振幅」代表不同位元，該方法為何？",
+      "options": [
+        "ASK",
+        "FSK",
+        "PSK",
+        "PCM"
+      ],
+      "answer": 0,
+      "explanation": "ASK＝Amplitude Shift Keying，振幅轉移鍵控；FSK 改變頻率，PSK 改變相位，PCM 是類比轉數位。",
+      "disputed": false
+    },
+    {
+      "id": "wan-39",
+      "sourceNo": 39,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-4-2",
+      "question": "FSK（Frequency Shift Keying）主要改變載波的哪一個參數？",
+      "options": [
+        "相位",
+        "頻率",
+        "傳輸線長度",
+        "資料位元數"
+      ],
+      "answer": 1,
+      "explanation": "FSK 是頻率轉移鍵控，以不同載波頻率表示資料。",
+      "disputed": false
+    },
+    {
+      "id": "wan-40",
+      "sourceNo": 40,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-3",
+      "question": "某訊號最高頻率為 2.5MHz，最低頻率為 750kHz，其頻寬為何？",
+      "options": [
+        "1.25MHz",
+        "1.5MHz",
+        "2.25MHz",
+        "1.75MHz"
+      ],
+      "answer": 3,
+      "explanation": "先統一單位：2.5 MHz＝2500 kHz，頻寬＝2500－750＝1750 kHz＝1.75 MHz。",
+      "disputed": false
+    },
+    {
+      "id": "wan-41",
+      "sourceNo": 41,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-5",
+      "question": "只有傳送端能對接收端送出訊號，接收端無法回送，這種方式稱為？",
+      "options": [
+        "全雙工",
+        "半雙工",
+        "單工",
+        "多工"
+      ],
+      "answer": 2,
+      "explanation": "單工（Simplex）只允許單向傳輸；半雙工可雙向但不同時；全雙工可同時雙向。",
+      "disputed": false
+    },
+    {
+      "id": "wan-42",
+      "sourceNo": 42,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-6",
+      "question": "在多條線路上同時傳送多個位元，屬於哪一種資料傳輸類型？",
+      "options": [
+        "平行傳輸",
+        "序列傳輸",
+        "全雙工",
+        "電路交換"
+      ],
+      "answer": 0,
+      "explanation": "平行傳輸利用多條路徑同時傳送多個位元；序列傳輸則一個位元接著一個位元傳送。",
+      "disputed": false
+    },
+    {
+      "id": "wan-43",
+      "sourceNo": 43,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch02",
+      "source": "Ch02 §2-8",
+      "question": "採奇同位檢查（Odd Parity）。若原始資料 1011001 含 4 個 1，新增的同位元應為多少？",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "不需加入"
+      ],
+      "answer": 1,
+      "explanation": "先數 1：1011001 有四個 1（偶數）。奇同位要求總數為奇數，加入 1 後變五個 1。",
+      "disputed": false
+    },
+    {
+      "id": "wan-44",
+      "sourceNo": 44,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-1-1",
+      "question": "所有電腦共用同一條主幹網路線，這是何種網路拓樸？",
+      "options": [
+        "星狀拓樸",
+        "環狀拓樸",
+        "匯流排拓樸",
+        "網狀拓樸"
+      ],
+      "answer": 2,
+      "explanation": "匯流排拓樸（Bus）各節點接到同一傳輸主幹，資料沿共用線路傳播。",
+      "disputed": false
+    },
+    {
+      "id": "wan-45",
+      "sourceNo": 45,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-1-2",
+      "question": "星狀拓樸若中央交換設備完全損壞，通常有何影響？",
+      "options": [
+        "所有節點可能失去互相連線能力",
+        "網路自動變成環狀拓樸",
+        "每個節點必定維持連線",
+        "傳輸速率自動增加"
+      ],
+      "answer": 0,
+      "explanation": "星狀拓樸依賴中央設備，各端點獨立連中央；中心故障會造成多數或全部節點無法互通。",
+      "disputed": false
+    },
+    {
+      "id": "wan-46",
+      "sourceNo": 46,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-1-4",
+      "question": "下列哪一種拓樸因節點之間具有較多備援路徑，通常可提高連線容錯性？",
+      "options": [
+        "匯流排拓樸",
+        "單線串接",
+        "星狀單中心",
+        "網狀拓樸"
+      ],
+      "answer": 3,
+      "explanation": "網狀（Mesh）可提供多條節點間路徑，當其中一條路徑故障時可能另有路線。",
+      "disputed": false
+    },
+    {
+      "id": "wan-47",
+      "sourceNo": 47,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-2-1",
+      "question": "雙絞線中，哪一種具有額外遮蔽層以降低電磁干擾？",
+      "options": [
+        "UTP",
+        "STP",
+        "RG-58",
+        "紅外線"
+      ],
+      "answer": 1,
+      "explanation": "STP＝Shielded Twisted Pair（遮蔽式雙絞線）；UTP 則為非遮蔽式。",
+      "disputed": false
+    },
+    {
+      "id": "wan-48",
+      "sourceNo": 48,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-2-3",
+      "question": "下列何者主要利用光訊號在纖芯中傳送資料？",
+      "options": [
+        "雙絞線",
+        "同軸電纜",
+        "光纖",
+        "無線電"
+      ],
+      "answer": 2,
+      "explanation": "光纖利用光傳輸資料；前兩者是銅導體，無線電則在空間中以電磁波傳輸。",
+      "disputed": false
+    },
+    {
+      "id": "wan-49",
+      "sourceNo": 49,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-2-5",
+      "question": "地面微波通訊設計時，最需要重視下列哪項傳輸條件？",
+      "options": [
+        "發射端與接收端視線路徑的遮蔽",
+        "每個節點都必須接同一銅纜",
+        "一定使用 BNC 接頭",
+        "完全不受障礙物影響"
+      ],
+      "answer": 0,
+      "explanation": "地面微波常採近似視線傳輸，路徑上的建築物或地形障礙可能阻隔訊號。",
+      "disputed": false
+    },
+    {
+      "id": "wan-50",
+      "sourceNo": 50,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-3-3",
+      "question": "下列哪一種設備主要用於重新產生或加強傳輸訊號，以延長傳輸距離？",
+      "options": [
+        "路由器",
+        "閘道器",
+        "應用伺服器",
+        "中繼器"
+      ],
+      "answer": 3,
+      "explanation": "中繼器（Repeater）主要在實體層重新整形／再生訊號，不負責跨網路路由決策。",
+      "disputed": false
+    },
+    {
+      "id": "wan-51",
+      "sourceNo": 51,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch03",
+      "source": "Ch03 §3-3-5、3-3-8",
+      "question": "一般第二層交換器（L2 Switch）轉送乙太網路訊框時，主要參考何種位址？",
+      "options": [
+        "URL",
+        "MAC 位址",
+        "網域名稱",
+        "HTTP 標頭"
+      ],
+      "answer": 1,
+      "explanation": "一般 L2 交換器依 MAC 位址表處理訊框轉送；網域名稱則由 DNS 解析。",
+      "disputed": false
+    },
+    {
+      "id": "wan-52",
+      "sourceNo": 52,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-2",
+      "question": "乙太網路（Ethernet）的主要 IEEE 標準是哪一個？",
+      "options": [
+        "IEEE 802.11",
+        "IEEE 802.15",
+        "IEEE 802.16",
+        "IEEE 802.3"
+      ],
+      "answer": 3,
+      "explanation": "講義列出 Ethernet、Fast/Gigabit Ethernet 均屬 IEEE 802.3 乙太網路體系。",
+      "disputed": false
+    },
+    {
+      "id": "wan-53",
+      "sourceNo": 53,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-2-3",
+      "question": "10BASE-T 中的「T」代表哪一種傳輸媒介？",
+      "options": [
+        "同軸電纜",
+        "雙絞線",
+        "光纖",
+        "衛星"
+      ],
+      "answer": 1,
+      "explanation": "10 表 10 Mbps，BASE 表基頻，T 表雙絞線（Twisted Pair）。",
+      "disputed": false
+    },
+    {
+      "id": "wan-54",
+      "sourceNo": 54,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-3",
+      "question": "Fast Ethernet 的典型傳輸速率為何？",
+      "options": [
+        "100Mbps",
+        "10Mbps",
+        "1000Mbps",
+        "10Gbps"
+      ],
+      "answer": 0,
+      "explanation": "Fast Ethernet 依講義為 100 Mbps（如 100BASE-TX）；10 Mbps 是早期 Ethernet。",
+      "disputed": false
+    },
+    {
+      "id": "wan-55",
+      "sourceNo": 55,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-4",
+      "question": "Gigabit Ethernet 的典型傳輸速率可表示為何？",
+      "options": [
+        "100Mbps",
+        "10Mbps",
+        "10Gbps",
+        "1000Mbps"
+      ],
+      "answer": 3,
+      "explanation": "Gigabit Ethernet＝1 Gbps＝1000 Mbps。",
+      "disputed": false
+    },
+    {
+      "id": "wan-56",
+      "sourceNo": 56,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-5",
+      "question": "10 Gigabit Ethernet 的標稱傳輸速率為何？",
+      "options": [
+        "100Mbps",
+        "1Gbps",
+        "10Gbps",
+        "100Gbps"
+      ],
+      "answer": 2,
+      "explanation": "10 Gigabit Ethernet 標稱 10 Gbps，常見名稱如 10GBASE-SR、10GBASE-T。",
+      "disputed": false
+    },
+    {
+      "id": "wan-57",
+      "sourceNo": 57,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-2-5",
+      "question": "傳統共享式 Ethernet 使用 CSMA/CD，這個機制主要用來處理哪種問題？",
+      "options": [
+        "DNS 名稱解析",
+        "媒介競爭與碰撞偵測",
+        "光纖熔接",
+        "網頁加密"
+      ],
+      "answer": 1,
+      "explanation": "CSMA/CD＝載波偵聽多重存取／碰撞偵測，用於共享媒介競爭；交換式全雙工 Ethernet 通常不再需要碰撞偵測。",
+      "disputed": false
+    },
+    {
+      "id": "wan-58",
+      "sourceNo": 58,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-8",
+      "question": "將同一實體交換網路依邏輯分組，形成不同廣播網域，主要使用哪項技術？",
+      "options": [
+        "VLAN",
+        "DNS",
+        "PCM",
+        "PSK"
+      ],
+      "answer": 0,
+      "explanation": "VLAN（虛擬區域網路）在實體 LAN 上建立邏輯區隔，常用以分離不同群組或部門。",
+      "disputed": false
+    },
+    {
+      "id": "wan-59",
+      "sourceNo": 59,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch04",
+      "source": "Ch04 §4-9",
+      "question": "員工在外地透過 Internet 安全連回公司的內部區域網路，最符合何種技術？",
+      "options": [
+        "Token Ring",
+        "CSMA/CD",
+        "FTTH",
+        "VPN"
+      ],
+      "answer": 3,
+      "explanation": "VPN（虛擬私人網路）可在公用網路建立安全的私人連線，支援遠端使用者及據點連線。",
+      "disputed": false
+    },
+    {
+      "id": "wan-60",
+      "sourceNo": 60,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-1-1",
+      "question": "通訊雙方在傳送資料前，先建立專屬邏輯路徑的交換方式為何？",
+      "options": [
+        "封包交換",
+        "資料元",
+        "電路交換",
+        "廣播傳輸"
+      ],
+      "answer": 2,
+      "explanation": "電路交換先建立專屬路徑再傳送；PSTN 傳統電話網路是講義例子。",
+      "disputed": false
+    },
+    {
+      "id": "wan-61",
+      "sourceNo": 61,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-1-2",
+      "question": "封包交換的「資料元（Datagram）」方式，封包可能如何到達目的地？",
+      "options": [
+        "各封包可各自選擇不同路徑",
+        "所有封包一定固定走同一路徑",
+        "必須先有電話撥號電路",
+        "只能使用光纖"
+      ],
+      "answer": 0,
+      "explanation": "資料元方式把封包視為獨立個體，可經不同路徑到達，由接收端重組。",
+      "disputed": false
+    },
+    {
+      "id": "wan-62",
+      "sourceNo": 62,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-1-2",
+      "question": "封包交換中的「虛擬電路（Virtual Circuit）」有何特點？",
+      "options": [
+        "每封包路徑必定不同",
+        "不能傳資料",
+        "只適用無線網路",
+        "事先設定邏輯路徑供後續封包依序傳送"
+      ],
+      "answer": 3,
+      "explanation": "虛擬電路方式事先決定邏輯路徑，封包沿該路徑傳輸；與逐包獨立選路的資料元不同。",
+      "disputed": false
+    },
+    {
+      "id": "wan-63",
+      "sourceNo": 63,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-3",
+      "question": "依講義，X.25 通訊協定包含幾個主要層次？",
+      "options": [
+        "2 個",
+        "3 個",
+        "5 個",
+        "7 個"
+      ],
+      "answer": 1,
+      "explanation": "X.25 分成實體層、連結存取層與封包層，共 3 個。",
+      "disputed": false
+    },
+    {
+      "id": "wan-64",
+      "sourceNo": 64,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-4",
+      "question": "Frame Relay 採虛擬電路傳送資料，其 PVC 指的是哪一種連線？",
+      "options": [
+        "永久式虛擬電路",
+        "實體電纜",
+        "點對點無線網路",
+        "私有雲伺服器"
+      ],
+      "answer": 0,
+      "explanation": "PVC＝Permanent Virtual Circuit（永久式虛擬電路）；SVC 則是交換式虛擬電路。",
+      "disputed": false
+    },
+    {
+      "id": "wan-65",
+      "sourceNo": 65,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-7",
+      "question": "ISDN（整合服務數位網路）的主要目的為何？",
+      "options": [
+        "只傳送文字",
+        "完全取代所有區域網路交換器",
+        "整合語音、資料及影像等服務於數位線路",
+        "僅提供衛星定位"
+      ],
+      "answer": 2,
+      "explanation": "ISDN 將語音、數據、影像等多種服務整合到數位線路。",
+      "disputed": false
+    },
+    {
+      "id": "wan-66",
+      "sourceNo": 66,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-8",
+      "question": "利用既有電話線路提供更高速資料上網服務的技術群稱為何者？",
+      "options": [
+        "Wi-Fi",
+        "Token Ring",
+        "RFID",
+        "xDSL"
+      ],
+      "answer": 3,
+      "explanation": "xDSL 包含 ADSL、HDSL、SDSL、VDSL 等，從既有電話線路發展較高速的接取。",
+      "disputed": false
+    },
+    {
+      "id": "wan-67",
+      "sourceNo": 67,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch05",
+      "source": "Ch05 §5-9",
+      "question": "FTTH 中的 H 代表哪個光纖延伸終點？",
+      "options": [
+        "Hub",
+        "Home（住家）",
+        "Highway",
+        "Host Protocol"
+      ],
+      "answer": 1,
+      "explanation": "FTTH＝Fiber To The Home，光纖到府；FTTB 則是光纖到建築物。",
+      "disputed": false
+    },
+    {
+      "id": "wan-68",
+      "sourceNo": 68,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-2",
+      "question": "WPAN（無線個人網路）所對應的 IEEE 標準主要是哪一個？",
+      "options": [
+        "IEEE 802.3",
+        "IEEE 802.11",
+        "IEEE 802.16",
+        "IEEE 802.15"
+      ],
+      "answer": 3,
+      "explanation": "講義把無線個人網路（WPAN）列於 IEEE 802.15 家族；WLAN 是 802.11，WMAN 是 802.16。",
+      "disputed": false
+    },
+    {
+      "id": "wan-69",
+      "sourceNo": 69,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-2-1",
+      "question": "藍牙（Bluetooth）在講義中主要使用哪個頻段？",
+      "options": [
+        "2.4GHz",
+        "13.56MHz",
+        "60Hz",
+        "900THz"
+      ],
+      "answer": 0,
+      "explanation": "藍牙是短距離、低功耗通訊技術，講義列主要使用 2.4 GHz 頻段。",
+      "disputed": false
+    },
+    {
+      "id": "wan-70",
+      "sourceNo": 70,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-2-2",
+      "question": "智慧家庭感測器需要低速、低功耗、多節點通訊，依講義哪種技術最適合？",
+      "options": [
+        "SONET",
+        "ZigBee",
+        "T-Carrier",
+        "10BASE5"
+      ],
+      "answer": 1,
+      "explanation": "ZigBee 著重短距離、低速率、低耗電，常見於感測、智慧家庭及工業控制。",
+      "disputed": false
+    },
+    {
+      "id": "wan-71",
+      "sourceNo": 71,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-2-4",
+      "question": "NFC 近場通訊在講義中列出的工作頻率為何？",
+      "options": [
+        "2.4GHz",
+        "5GHz",
+        "13.56MHz",
+        "100MHz"
+      ],
+      "answer": 2,
+      "explanation": "NFC 使用 13.56 MHz 頻段，適用近距離感應、票證及行動支付等情境。",
+      "disputed": false
+    },
+    {
+      "id": "wan-72",
+      "sourceNo": 72,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-3",
+      "question": "一般 Wi-Fi 無線區域網路採用下列哪個 IEEE 標準家族？",
+      "options": [
+        "IEEE 802.11",
+        "IEEE 802.3",
+        "IEEE 802.5",
+        "IEEE 802.16"
+      ],
+      "answer": 0,
+      "explanation": "WLAN／Wi-Fi 對應 IEEE 802.11 系列；802.3 是有線 Ethernet。",
+      "disputed": false
+    },
+    {
+      "id": "wan-73",
+      "sourceNo": 73,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-3",
+      "question": "在支援 Wi-Fi Direct 的裝置間，若不透過無線基地台直接傳資料，屬於何種連線方式？",
+      "options": [
+        "一定要接有線交換器",
+        "只允許單向傳輸",
+        "必須透過 GEO 衛星",
+        "裝置間點對點通訊"
+      ],
+      "answer": 3,
+      "explanation": "Wi-Fi Direct 支援裝置點對點傳輸，不一定要經傳統 AP（基地台）。",
+      "disputed": false
+    },
+    {
+      "id": "wan-74",
+      "sourceNo": 74,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-4",
+      "question": "WiMAX 使用的無線都會網路（WMAN）標準是哪一個？",
+      "options": [
+        "IEEE 802.15",
+        "IEEE 802.16",
+        "IEEE 802.5",
+        "IEEE 802.3"
+      ],
+      "answer": 1,
+      "explanation": "講義記載 WMAN 採用 IEEE 802.16，相關認證稱 WiMAX。",
+      "disputed": false
+    },
+    {
+      "id": "wan-75",
+      "sourceNo": 75,
+      "originalNo": null,
+      "must": false,
+      "chapter": "Ch06",
+      "source": "Ch06 §6-5",
+      "question": "根據課本的行動通訊世代整理，下列哪一代的主要特徵為「開始提供數位語音通訊」？",
+      "options": [
+        "第一代（1G）",
+        "第三代（3G）",
+        "第二代（2G）",
+        "第五代（5G）"
+      ],
+      "answer": 2,
+      "explanation": "1G 主要是類比語音，2G 轉為數位語音；3G 以後進一步增強行動資料服務。",
+      "disputed": false
+    }
+  ],
+  "computer": [
+    {
+      "id": "cpu-01",
+      "sourceNo": 1,
+      "originalNo": 1,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在典型的程式翻譯流程中，組譯器（Assembler）的主要工作為何？",
+      "options": [
+        "將機器碼還原為高階語言",
+        "將組合語言轉換成機器碼",
+        "將程式資料永久儲存至 SSD",
+        "將機器碼轉換成電路設計圖"
+      ],
+      "answer": 1,
+      "explanation": "組合語言以助記符號描述機器指令；Assembler 將它翻成處理器可執行的機器碼。反組譯是相反方向。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-02",
+      "sourceNo": 2,
+      "originalNo": 2,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "兩款處理器都支援相同的乘法指令，但甲使用專用乘法器，乙使用多次加法完成乘法。這項差異主要屬於哪一層面？",
+      "options": [
+        "高階程式語言的語法",
+        "應用程式的操作介面",
+        "指令集對外定義的功能",
+        "計算機組織的內部實作"
+      ],
+      "answer": 3,
+      "explanation": "兩者「乘法指令」對軟體的功能相同，差在內部用專用乘法器或多次加法完成，屬於計算機組織／微架構。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-03",
+      "sourceNo": 3,
+      "originalNo": 3,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "分層抽象化（Abstraction）對電腦系統設計的主要幫助為何？",
+      "options": [
+        "讓各層透過明確介面合作，降低理解底層細節的負擔",
+        "讓所有軟體都能直接控制每個電晶體",
+        "讓高階程式不經任何轉換就由硬體執行",
+        "讓所有硬體元件具有相同的速度"
+      ],
+      "answer": 0,
+      "explanation": "每層只需依據公開介面使用下一層功能，例如高階語言不必直接管理電晶體的開關。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-04",
+      "sourceNo": 4,
+      "originalNo": 4,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在典型的 Load/Store 架構中，若兩個加法運算元都位於主記憶體，通常應如何完成加法？",
+      "options": [
+        "由 SSD 直接完成加法，再把結果送回 CPU",
+        "使用 Store 指令將兩個運算元送入 ALU 後相加",
+        "先將運算元載入暫存器，再使用算術指令相加",
+        "使用加法指令直接對兩個主記憶體位置運算"
+      ],
+      "answer": 2,
+      "explanation": "典型 Load/Store 架構的算術指令在暫存器間運算：先 Load 兩筆資料，執行 add，再依需要 Store 結果。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-05",
+      "sourceNo": 5,
+      "originalNo": 5,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "下列哪一項工作最直接屬於算術邏輯單元（ALU）的功能？",
+      "options": [
+        "對兩筆資料進行位元 AND 運算",
+        "長期保存關機後仍需保留的檔案",
+        "解碼指令並產生各項控制訊號",
+        "保存目前指令的記憶體位址"
+      ],
+      "answer": 0,
+      "explanation": "AND 是典型 ALU 邏輯運算；SSD 負責持久儲存，PC 記錄指令位址，控制單元負責控制訊號。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-06",
+      "sourceNo": 6,
+      "originalNo": 6,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "CPU 解碼指令後，需要產生 RegWrite、MemRead、MemWrite 等訊號。這些訊號主要由哪個單元產生？",
+      "options": [
+        "算術邏輯單元（ALU）",
+        "程式計數器（PC）",
+        "二級儲存裝置（SSD）",
+        "控制單元（Control Unit）"
+      ],
+      "answer": 3,
+      "explanation": "RegWrite、MemRead、MemWrite 決定暫存器和記憶體的讀寫控制，由 Control Unit 依指令解碼產生。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-07",
+      "sourceNo": 7,
+      "originalNo": 7,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "假設系統採用位元組定址，每條指令固定為 32 位元。程式計數器（PC）目前指向位址 0x1000 的待執行指令。從該指令開始，連續依序執行三條指令，且沒有分支、跳躍或例外。接下來待執行指令的位址為何？",
+      "options": [
+        "0x1003",
+        "0x1008",
+        "0x100C",
+        "0x1020"
+      ],
+      "answer": 2,
+      "explanation": "一條指令為 32 bits＝4 Bytes；三條共 3×4＝12 Bytes＝0x0C。下一 PC＝0x1000＋0x0C＝0x100C。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-08",
+      "sourceNo": 8,
+      "originalNo": 8,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "編譯器發現同時需要保留的變數太多，無法全部放入可用暫存器，因此將部分變數移至主記憶體。此現象稱為什麼？",
+      "options": [
+        "暫存器溢出（Register Spilling）",
+        "指令解碼（Instruction Decode）",
+        "時脈提升（Clock Boosting）",
+        "分支跳躍（Branching）"
+      ],
+      "answer": 0,
+      "explanation": "暫存器數不足時，把部分活躍變數暫時放到記憶體，稱 register spilling，可能增加 Load/Store 成本。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-09",
+      "sourceNo": 9,
+      "originalNo": 9,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某文件已儲存至 SSD，但使用者後來的修改仍只存在 DRAM 中，尚未存檔。若突然斷電，最可能發生什麼情況？",
+      "options": [
+        "DRAM 保留修改內容，SSD 的舊版本消失",
+        "DRAM 與 SSD 都能完整保留最新修改",
+        "SSD 會自動取得 DRAM 中尚未存檔的修改",
+        "SSD 保留已儲存版本，DRAM 中未存檔的修改遺失"
+      ],
+      "answer": 3,
+      "explanation": "DRAM 是揮發性，突然斷電將遺失尚未持久化的修改；SSD 保留已寫入的舊版本。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-10",
+      "sourceNo": 10,
+      "originalNo": 10,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "電腦採用「暫存器、快取、DRAM、SSD」的階層式設計，主要是為了處理哪一項工程取捨？",
+      "options": [
+        "存取速度、指令數量與處理器核心數",
+        "存取速度、儲存容量與每位元成本",
+        "儲存容量、指令格式與處理器時脈",
+        "每位元成本、指令長度與暫存器編號"
+      ],
+      "answer": 1,
+      "explanation": "越靠近 CPU 的記憶體通常越快、容量較小、每位元成本較高；階層式設計平衡三者。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-11",
+      "sourceNo": 11,
+      "originalNo": 11,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在採用 IF（指令擷取）、ID（指令解碼）、EX（執行）、MEM（記憶體存取）、WB（寫回）的典型五階段 CPU 模型中，Load 指令「從資料記憶體讀出資料」主要發生在哪個階段？",
+      "options": [
+        "IF：指令擷取",
+        "ID：指令解碼",
+        "MEM：記憶體存取",
+        "WB：寫回"
+      ],
+      "answer": 2,
+      "explanation": "IF 取「指令」，ID 解碼，EX 計算有效位址，MEM 從資料記憶體取出資料，WB 寫回暫存器。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-12",
+      "sourceNo": 12,
+      "originalNo": 12,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某處理器規格標示為「8 Cores、16 Threads」。下列解讀何者正確？",
+      "options": [
+        "處理器具有 16 個實體核心與 8 個邏輯處理器",
+        "每個實體核心都具有 16 個邏輯處理器",
+        "處理器共有 24 個實體核心",
+        "處理器具有 8 個實體核心，並提供 16 個邏輯處理器"
+      ],
+      "answer": 3,
+      "explanation": "Cores 通常是實體核心數；Threads 此處表示可同時呈現的邏輯處理器數，故 8 實體／16 邏輯。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-13",
+      "sourceNo": 13,
+      "originalNo": 13,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "比較 SATA SSD 與 PCIe NVMe SSD 時，下列敘述何者正確？",
+      "options": [
+        "SATA SSD 採用揮發性儲存元件，因此斷電後無法保留資料",
+        "PCIe NVMe SSD 通常具有較高傳輸頻寬，實際效能仍受裝置與工作負載影響",
+        "PCIe NVMe SSD 的傳輸速度由儲存容量決定，容量相同的裝置效能相同",
+        "SATA SSD 與 PCIe NVMe SSD 的差異主要在容量，傳輸介面不影響效能"
+      ],
+      "answer": 1,
+      "explanation": "NVMe 透過 PCIe，通常可提供比 SATA 更高的頻寬；真實速度仍取決於 SSD 規格、散熱與工作負載。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-14",
+      "sourceNo": 14,
+      "originalNo": 14,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "使用者送出查詢後，直到完整結果顯示所經過的反應時間（Response Time），應包含哪些時間？",
+      "options": [
+        "僅包含 CPU 實際執行該任務的時間",
+        "包含 CPU 處理、I/O 等待與排程等待等總經過時間",
+        "僅包含程式從儲存裝置載入記憶體的時間",
+        "僅包含 CPU 解碼與執行算術指令的時間"
+      ],
+      "answer": 1,
+      "explanation": "反應時間是使用者感受到的整體經過時間，不是只有 CPU 計算時間；還包括排程、磁碟或網路 I/O 等待。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-15",
+      "sourceNo": 15,
+      "originalNo": 15,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某伺服器升級後，每秒完成的請求數由 800 增至 1,200，但單一請求的平均反應時間維持不變。下列判斷何者正確？",
+      "options": [
+        "吞吐量不變，單一請求的平均反應時間縮短",
+        "吞吐量下降，單一請求的平均反應時間不變",
+        "吞吐量提高，單一請求的平均反應時間縮短",
+        "吞吐量提高，單一請求的平均反應時間不變"
+      ],
+      "answer": 3,
+      "explanation": "吞吐量比較：1200÷800＝1.5，增加 50%；題目已明示單一請求平均反應時間不變。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-16",
+      "sourceNo": 16,
+      "originalNo": 16,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "同一程式在優化前需執行 30 秒，優化後需 20 秒。以優化前為基準，其加速比（Speedup）為何？",
+      "options": [
+        "1.5",
+        "0.67",
+        "0.33",
+        "2.0"
+      ],
+      "answer": 0,
+      "explanation": "Speedup＝優化前時間÷優化後時間＝30÷20＝1.5 倍。不要把「時間減少 33.3%」誤當加速比。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-17",
+      "sourceNo": 17,
+      "originalNo": 17,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某 CPU 的固定時脈頻率為 4 GHz，其時脈週期為何？",
+      "options": [
+        "4 ns",
+        "2.5 ns",
+        "0.25 ns",
+        "0.025 ns"
+      ],
+      "answer": 2,
+      "explanation": "時脈週期 T＝1/f＝1/(4×10⁹) 秒＝0.25×10⁻⁹ 秒＝0.25 ns。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-18",
+      "sourceNo": 18,
+      "originalNo": 18,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "CPU 效能公式中的指令總數 IC（Instruction Count），主要指的是什麼？",
+      "options": [
+        "該次程式執行實際執行的機器指令總數",
+        "高階語言原始程式檔案中的總行數",
+        "執行檔內不同機器指令種類的總數",
+        "處理器指令集規格中定義的指令總數"
+      ],
+      "answer": 0,
+      "explanation": "IC 是這次執行「動態」發生的機器指令條數；與程式碼行數或 ISA 的指令種類數不同。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-19",
+      "sourceNo": 19,
+      "originalNo": 19,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某程式的動態指令中，算術指令占 50%、記憶體指令占 30%、分支指令占 20%，各類平均每指令時脈週期數（CPI）分別為 1、3、2。該程式的加權平均 CPI 為何？",
+      "options": [
+        "2.0",
+        "1.5",
+        "2.2",
+        "1.8"
+      ],
+      "answer": 3,
+      "explanation": "加權 CPI＝0.50×1＋0.30×3＋0.20×2＝0.50＋0.90＋0.40＝1.80。各比例加總應為 100%。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-20",
+      "sourceNo": 20,
+      "originalNo": 20,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某處理器執行一段程式時，量得平均每指令時脈週期數（CPI）為 0.5。下列解讀何者正確？",
+      "options": [
+        "每條指令的執行延遲都是半個時脈週期",
+        "這項結果無效，因為任何處理器的 CPI 都不得小於 1",
+        "在該量測範圍內，平均每個時脈週期完成 2 條指令",
+        "處理器的時脈頻率必須是 0.5 GHz"
+      ],
+      "answer": 2,
+      "explanation": "CPI＝總時脈週期數÷完成指令數＝0.5，因此平均 IPC＝1/CPI＝2 條／週期；不代表單條指令延遲只有半個週期。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-21",
+      "sourceNo": 21,
+      "originalNo": 21,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某程式實際執行 6×10⁸ 條機器指令，平均每指令時脈週期數（CPI）為 2，CPU 以固定 3 GHz 運作。依 CPU 效能公式，其 CPU 執行時間為何？",
+      "options": [
+        "0.1 秒",
+        "0.2 秒",
+        "4.0 秒",
+        "0.4 秒"
+      ],
+      "answer": 3,
+      "explanation": "CPU 時間＝IC×CPI÷時脈頻率＝(6×10⁸×2)÷(3×10⁹)＝0.4 秒。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-22",
+      "sourceNo": 22,
+      "originalNo": 22,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "同一程式在 CPU A、B 上實際執行的機器指令總數（IC）相同。A 的固定時脈為 3 GHz、平均每指令時脈週期數（CPI）為 2；B 的固定時脈為 2 GHz、平均 CPI 為 1。以 CPU 執行時間的倒數定義效能，下列比較何者正確？",
+      "options": [
+        "A 的效能約為 B 的 1.50 倍",
+        "B 的效能約為 A 的 1.33 倍",
+        "A 的效能約為 B 的 1.33 倍",
+        "B 的效能約為 A 的 2.00 倍"
+      ],
+      "answer": 1,
+      "explanation": "相同 IC 下：T_A＝IC×2/3，T_B＝IC×1/2；T_A/T_B＝(2/3)/(1/2)＝4/3≈1.33。B 較快，效能是 A 的約 1.33 倍。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-23",
+      "sourceNo": 23,
+      "originalNo": 23,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在同一顆固定時脈的 CPU 上執行相同工作，編譯器優化後，動態機器指令總數（IC）變為優化前的 0.8 倍，平均每指令時脈週期數（CPI）變為優化前的 1.5 倍。優化後的 CPU 執行時間如何變化？",
+      "options": [
+        "變為原本的 0.8 倍，減少 20%",
+        "變為原本的 0.3 倍，減少 70%",
+        "變為原本的 1.2 倍，增加 20%",
+        "變為原本的 1.5 倍，增加 50%"
+      ],
+      "answer": 2,
+      "explanation": "時脈不變時，時間 ∝ IC×CPI。新／舊時間＝0.8×1.5＝1.2，因此增加 20%（反而變慢）。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-24",
+      "sourceNo": 24,
+      "originalNo": 24,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在動態機器指令總數（IC）與時脈頻率不變的條件下，快取未命中造成額外等待週期增加，最直接影響 CPU 效能公式中的哪個因子？其中 CPI 代表平均每指令時脈週期數。",
+      "options": [
+        "IC 下降",
+        "時脈頻率上升",
+        "時脈週期縮短",
+        "平均 CPI 上升"
+      ],
+      "answer": 3,
+      "explanation": "快取未命中會增加等待的時脈週期，若 IC 和頻率固定，最直接使平均 CPI 變高。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-25",
+      "sourceNo": 25,
+      "originalNo": 25,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "對某固定工作量程式進行優化：占原本執行時間 60% 的部分，優化後只需該部分原本時間的三分之一；其餘 40% 的執行時間不變，且忽略額外開銷。依 Amdahl 定律，整體加速比（優化前總時間／優化後總時間）約為多少？",
+      "options": [
+        "1.67",
+        "3.00",
+        "2.50",
+        "1.20"
+      ],
+      "answer": 0,
+      "explanation": "Amdahl：新時間／舊時間＝不可改善 0.4＋可改善 0.6×(1/3)＝0.6；整體 Speedup＝1/0.6≈1.67。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-26",
+      "sourceNo": 26,
+      "originalNo": 26,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某固定工作量程式原本執行時間中，有 25% 的部分完全無法加速，其餘 75% 可持續改善。假設沒有額外開銷，當可改善部分的執行時間趨近於零時，整體加速比（優化前總時間／優化後總時間）的理論上限為何？",
+      "options": [
+        "1.33",
+        "4.00",
+        "3.00",
+        "無上限"
+      ],
+      "answer": 1,
+      "explanation": "即使可改善 75% 所需時間趨近 0，仍有 25% 無法縮短。上限 Speedup＝1/0.25＝4 倍。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-27",
+      "sourceNo": 27,
+      "originalNo": 27,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "相較於以十個接近的電壓區間直接表示十進位數字，數位電路採用二進位的主要工程理由為何？",
+      "options": [
+        "高、低兩種邏輯狀態較容易可靠區分並保留容錯空間",
+        "二進位可以讓有限位元數表示任意大的整數",
+        "二進位資料在實體電路中完全不受雜訊影響",
+        "二進位能以一個位元直接表示十種不同數值"
+      ],
+      "answer": 0,
+      "explanation": "二進位使用兩種可分辨的電壓／邏輯狀態，讓電路較容易設計雜訊容限；不代表完全免疫雜訊。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-28",
+      "sourceNo": 28,
+      "originalNo": 28,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "將 8 位元二進位數 10110110 視為無號整數，其十進位值為何？",
+      "options": [
+        "178",
+        "−74",
+        "186",
+        "182"
+      ],
+      "answer": 3,
+      "explanation": "依位元權重換算：10110110₂＝128＋32＋16＋4＋2＝182。最高位在「無號」表示下仍是 +128。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-29",
+      "sourceNo": 29,
+      "originalNo": 29,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "十六進位數 0x6D 對應的完整 8 位元二進位表示為何？",
+      "options": [
+        "11010110",
+        "01101101",
+        "01101110",
+        "11010011"
+      ],
+      "answer": 1,
+      "explanation": "十六進位 6＝0110，D＝1101；每個十六進位數字對應 4 bits，合併為 0110 1101。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-30",
+      "sourceNo": 30,
+      "originalNo": 30,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某資料欄位以 12 位元無號整數表示數值，其可表示的十進位整數範圍為何？",
+      "options": [
+        "0 至 4,095",
+        "0 至 4,096",
+        "−2,048 至 2,047",
+        "−4,096 至 4,095"
+      ],
+      "answer": 0,
+      "explanation": "n 位元無號整數的範圍為 0～(2ⁿ−1)。n＝12 時，2¹²−1＝4095。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-31",
+      "sourceNo": 31,
+      "originalNo": 31,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "使用 8 位元二補數表示有號整數時，其可表示的十進位整數範圍為何？",
+      "options": [
+        "−127 至 127",
+        "−128 至 128",
+        "−128 至 127",
+        "0 至 255"
+      ],
+      "answer": 2,
+      "explanation": "n 位元二補數範圍為 −2ⁿ⁻¹～(2ⁿ⁻¹−1)。n＝8 得 −128～127。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-32",
+      "sourceNo": 32,
+      "originalNo": 32,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "十進位整數 −37 的 8 位元二補數表示為何？",
+      "options": [
+        "10100101",
+        "11011011",
+        "11011010",
+        "00100101"
+      ],
+      "answer": 1,
+      "explanation": "先寫 +37＝00100101；逐位反相為 11011010；再加 1，得到 −37 的二補數 11011011。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-33",
+      "sourceNo": 33,
+      "originalNo": 33,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "使用同一個 n 位元加法器實作二補數減法 A−B，只保留結果的低 n 位元。下列哪個運算式能得到相同的 n 位元結果？其中 ~B 表示將 B 的 n 個位元逐位反相。",
+      "options": [
+        "A＋~B",
+        "A＋B＋1",
+        "A＋~B＋1",
+        "~A＋B＋1"
+      ],
+      "answer": 2,
+      "explanation": "二補數減法 A−B＝A＋(−B)，而 −B 在 n 位元下是 ~B＋1，因此公式為 A＋~B＋1（只保留低 n 位元）。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-34",
+      "sourceNo": 34,
+      "originalNo": 34,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "以 8 位元二補數進行有號加法 90＋70，只保留結果的低 8 位元。將保留的位元重新解讀為二補數有號整數，下列何者正確？",
+      "options": [
+        "結果位元為 10100000，解讀為 −96，發生有號溢位",
+        "結果位元為 10100000，解讀為 160，未發生有號溢位",
+        "結果位元為 01111111，解讀為 127，發生有號溢位",
+        "結果位元為 10100000，解讀為 −96，未發生有號溢位"
+      ],
+      "answer": 0,
+      "explanation": "90＋70＝160，超出 8 位元有號上限 127。160 的低 8 bits＝10100000，以二補數解讀：160−256＝−96，故有號溢位。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-35",
+      "sourceNo": 35,
+      "originalNo": 35,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "8 位元加法器執行 11111111＋00000001，僅保留低 8 位元結果。若同時檢查最高位向外進位（Carry-out）與二補數有號溢位（Overflow），下列何者正確？",
+      "options": [
+        "結果為 00000000，Carry-out＝0，Overflow＝1",
+        "結果為 00000000，Carry-out＝1，Overflow＝0",
+        "結果為 00000000，Carry-out＝1，Overflow＝1",
+        "結果為 11111111，Carry-out＝0，Overflow＝0"
+      ],
+      "answer": 1,
+      "explanation": "0xFF＋0x01＝0x100；保留低 8 bits＝0x00，向外 Carry-out＝1。若解讀有號：−1＋1＝0，未超過 −128～127，Overflow＝0。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-36",
+      "sourceNo": 36,
+      "originalNo": 36,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某 8 位元資料 x＝0xA6。若要保留低 4 位元並將高 4 位元清為 0，執行位元 AND 運算 x & 0x0F 後，結果為何？",
+      "options": [
+        "0xAF",
+        "0xA0",
+        "0xF6",
+        "0x06"
+      ],
+      "answer": 3,
+      "explanation": "0xA6＝1010 0110；0x0F＝0000 1111，AND 後只保留低四位 0110＝0x06。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-37",
+      "sourceNo": 37,
+      "originalNo": 37,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某 8 位元資料 x 的位元由右至左編號為 0 至 7。若只想反轉位元 5，並保留其他位元不變，應使用下列哪一個運算式？其中 &、|、^ 分別表示位元 AND、OR、XOR。",
+      "options": [
+        "x ^ 0x20",
+        "x | 0x20",
+        "x & 0xDF",
+        "x ^ 0x10"
+      ],
+      "answer": 0,
+      "explanation": "位元 5 的遮罩為 2⁵＝32＝0x20；XOR 1 會翻轉對應位，其餘位 XOR 0 不變，故 x ^ 0x20。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-38",
+      "sourceNo": 38,
+      "originalNo": 38,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "對 8 位元資料 10010110 分別執行「邏輯右移 2 位」與「算術右移 2 位」，兩者都保留 8 位元；算術右移以原最高位補入。兩種結果依序為何？",
+      "options": [
+        "11100101、00100101",
+        "00100101、00100101",
+        "00100101、11100101",
+        "11100101、11100101"
+      ],
+      "answer": 2,
+      "explanation": "原值 10010110。邏輯右移補 0→00100101；算術右移複製原符號位 1→11100101。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-39",
+      "sourceNo": 39,
+      "originalNo": 39,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "IEEE 754 的 32 位元單精度浮點數，其儲存格式中的符號欄位、指數欄位與小數欄位，分別占多少位元？",
+      "options": [
+        "1、7、24",
+        "1、8、23",
+        "1、11、20",
+        "2、8、22"
+      ],
+      "answer": 1,
+      "explanation": "IEEE 754 單精度共 32 bits＝符號 1＋指數 8＋小數（fraction）23。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-40",
+      "sourceNo": 40,
+      "originalNo": 40,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某晶片團隊希望以 RISC-V 為基礎，加入符合特定演算法需求的自訂指令。這主要運用了 RISC-V 的哪項設計特性？",
+      "options": [
+        "所有指令都必須在一個時脈週期內完成",
+        "所有晶片都必須使用相同的內部電路",
+        "處理器可依程式需求自動增加暫存器數量",
+        "指令集具有可擴充性，可加入專用運算指令"
+      ],
+      "answer": 3,
+      "explanation": "RISC-V 是可擴充 ISA，可在基本指令外加入標準或自訂擴充，以支援特定運算。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-41",
+      "sourceNo": 41,
+      "originalNo": 41,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在標準 RISC-V RV32I 基本整數指令集中，整數暫存器的編號範圍及每個暫存器的架構寬度為何？",
+      "options": [
+        "x0 至 x15，每個 32 位元",
+        "x0 至 x31，每個 32 位元",
+        "x0 至 x31，每個 64 位元",
+        "x1 至 x32，每個 32 位元"
+      ],
+      "answer": 1,
+      "explanation": "RV32I 的整數暫存器為 x0～x31，共 32 個，每個架構寬度 32 bits；x0 的值固定為 0。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-42",
+      "sourceNo": 42,
+      "originalNo": 42,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，已知 x6＝9，依序執行下列兩條指令。執行完成後，x0 與 x7 的十進位值依序為何？",
+      "options": [
+        "5、14",
+        "5、9",
+        "0、9",
+        "0、14"
+      ],
+      "answer": 2,
+      "explanation": "第一行 addi x0, x0, 5 對 x0 的寫入被忽略，所以 x0＝0；第二行 x7＝x0＋x6＝0＋9＝9。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-43",
+      "sourceNo": 43,
+      "originalNo": 43,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，執行前 x5＝3，依序執行下列指令。依標準 ABI 暫存器別名，x6 最後的十進位值為何？",
+      "options": [
+        "20",
+        "5",
+        "18",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "RISC-V ABI 中 t0 是 x5 的別名。先讓 x5＝18，再執行 x6＝x5＋2＝20；不使用最初 x5＝3。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-44",
+      "sourceNo": 44,
+      "originalNo": 44,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，執行前 x6＝9、x7＝14。執行 sub x5, x6, x7 後，將 x5 視為 32 位元二補數有號整數，其十進位值為何？",
+      "options": [
+        "5",
+        "23",
+        "14",
+        "−5"
+      ],
+      "answer": 3,
+      "explanation": "sub x5, x6, x7 代表 x5＝x6−x7＝9−14＝−5；RV32I 以 32 位元二補數保存。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-45",
+      "sourceNo": 45,
+      "originalNo": 45,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，變數 g、h、i 分別存於 x10、x11、x12，要計算 f＝g＋h−i，並將 f 寫入 x13。允許使用 t0 暫存中間結果，且須保留 x10、x11、x12。下列哪一組指令正確？假設運算不溢位。",
+      "options": [
+        "add t0, x10, x11\nsub x13, x12, t0",
+        "add t0, x10, x11\nsub x13, t0, x12",
+        "sub t0, x10, x11\nadd x13, t0, x12",
+        "add t0, x11, x12\nsub x13, t0, x10"
+      ],
+      "answer": 1,
+      "explanation": "先 add t0, x10, x11 得 g＋h；再 sub x13, t0, x12 得 (g＋h)−i。來源暫存器 x10、x11、x12 不會被改動。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-46",
+      "sourceNo": 46,
+      "originalNo": 46,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RISC-V 指令 addi x5, x6, 7 中，立即數 7 的資料來源為何？",
+      "options": [
+        "常數 7 直接編碼在指令的立即數欄位中",
+        "從整數暫存器 x7 讀取的數值",
+        "從主記憶體位址 7 讀取的數值",
+        "從目的暫存器 x5 讀取的原始數值"
+      ],
+      "answer": 0,
+      "explanation": "addi 的最後一個操作數是立即數（immediate），本題的常數 7 直接在機器指令的立即數欄位中。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-47",
+      "sourceNo": 47,
+      "originalNo": 47,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，要將 x6 的值減去常數 12，結果寫入 x5，且不改變 x6。下列哪條基本指令可完成此工作？",
+      "options": [
+        "addi x5, x6, 12",
+        "sub x5, x6, x0",
+        "sub x5, x0, x6",
+        "addi x5, x6, -12"
+      ],
+      "answer": 3,
+      "explanation": "用 addi 也能做減法：x5＝x6＋(−12)；不會改動來源暫存器 x6。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-48",
+      "sourceNo": 48,
+      "originalNo": 48,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，從第一條開始依序執行下列全部指令。最後 x6、x7 的十進位值依序為何？",
+      "options": [
+        "6、4",
+        "12、4",
+        "12、10",
+        "6、10"
+      ],
+      "answer": 2,
+      "explanation": "依序：x5＝8 → x6＝8＋4＝12 → x5 改為 2 → x7＝12−2＝10，故 (x6,x7)＝(12,10)。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-49",
+      "sourceNo": 49,
+      "originalNo": 49,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，已知 x5＝0x00000120、x6＝0x0000000A。執行 or x7, x5, x6 後，x7 的 32 位元十六進位值為何？",
+      "options": [
+        "0x00000000",
+        "0x0000012A",
+        "0x00000120",
+        "0x0000000A"
+      ],
+      "answer": 1,
+      "explanation": "位元 OR 只要任一位為 1，結果就是 1。0x120 | 0x00A＝0x12A，補足 32 bits：0x0000012A。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-50",
+      "sourceNo": 50,
+      "originalNo": 50,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，x5 原本可以是任意 32 位元資料。執行 xor x5, x5, x5 後，x5 的值為何？",
+      "options": [
+        "0x00000000",
+        "保留 x5 原值",
+        "0xFFFFFFFF",
+        "僅將 x5 的最高位反轉"
+      ],
+      "answer": 0,
+      "explanation": "每一位 b XOR b＝0，因此 x5 ^ x5 對任意 32 位元原值均為 0x00000000。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-51",
+      "sourceNo": 51,
+      "originalNo": 51,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，已知 x6＝3、x7＝2。比較分別從此初始狀態執行的兩條指令：sll x5, x6, x7 與 slli x5, x6, 7。兩者所得 x5 的十進位值依序為何？",
+      "options": [
+        "384、12",
+        "21、6",
+        "12、21",
+        "12、384"
+      ],
+      "answer": 3,
+      "explanation": "sll 的位移量來自 x7＝2：3×2²＝12；slli 的位移量是指令中的常數 7：3×2⁷＝384。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-52",
+      "sourceNo": 52,
+      "originalNo": 52,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，已知 x6＝0x40000001。執行 slli x5, x6, 2，只保留 32 位元結果。x5 的十六進位值為何？",
+      "options": [
+        "0x00000001",
+        "0x00000000",
+        "0x00000004",
+        "0x40000004"
+      ],
+      "answer": 2,
+      "explanation": "0x40000001 左移 2 位等於 0x100000004；但 RV32I 只保留低 32 bits，因此結果為 0x00000004。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-53",
+      "sourceNo": 53,
+      "originalNo": 53,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某 RV32I 系統採用位元組定址（Byte Addressing）。一筆 32 位元 Word 資料從十進位位址 1024 開始連續儲存。這筆資料占用的最後一個位元組位址為何？",
+      "options": [
+        "1024",
+        "1027",
+        "1028",
+        "1055"
+      ],
+      "answer": 1,
+      "explanation": "一個 32-bit Word＝4 Bytes，占位址 1024、1025、1026、1027，因此最後位址為 1024＋4−1＝1027。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-54",
+      "sourceNo": 54,
+      "originalNo": 54,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，s0 的十進位值為 1000。執行 lw t0, 12(s0) 時，實際存取的有效位址（Effective Address）為何？假設此位址可正常讀取。",
+      "options": [
+        "12",
+        "1000",
+        "1048",
+        "1012"
+      ],
+      "answer": 3,
+      "explanation": "lw t0, 12(s0) 使用 Base＋Offset 定址：有效位址＝s0＋12＝1000＋12＝1012。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-55",
+      "sourceNo": 55,
+      "originalNo": 55,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，執行前 s0＝2048、t0＝9，從十進位位址 2048 開始的 32 位元記憶體資料為 73。執行 lw t0, 0(s0) 後，下列何者正確？假設讀取成功。",
+      "options": [
+        "t0＝73，s0＝2048，原記憶體資料仍為 73",
+        "t0＝2048，s0＝2048，原記憶體資料仍為 73",
+        "t0＝73，s0＝2052，原記憶體資料仍為 73",
+        "t0＝9，s0＝2048，原記憶體資料變為 9"
+      ],
+      "answer": 0,
+      "explanation": "lw 把記憶體位址 2048 的 Word（73）載入 t0；不會遞增 s0，也不會更動原記憶體。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-56",
+      "sourceNo": 56,
+      "originalNo": 56,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，執行前 s0＝3000、t1＝36，從十進位位址 3004 開始的 32 位元記憶體資料為 8。執行 sw t1, 4(s0) 後，下列何者正確？假設寫入成功。",
+      "options": [
+        "位址 3004 的資料仍為 8，t1＝8，s0＝3000",
+        "位址 3004 的資料變為 36，t1＝0，s0＝3000",
+        "位址 3004 的資料變為 36，t1＝36，s0＝3000",
+        "位址 3004 的資料變為 36，t1＝36，s0＝3004"
+      ],
+      "answer": 2,
+      "explanation": "sw t1, 4(s0) 把 t1＝36 寫到位址 3000＋4＝3004；sw 不會自動修改 t1 或 s0。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-57",
+      "sourceNo": 57,
+      "originalNo": 57,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，陣列 A 的每個元素為 32 位元整數、占 4 Bytes，連續儲存且索引從 0 開始。s0 已保存 A[0] 的位址。若要把 A[3] 讀入 t0，應使用哪條指令？假設陣列存取有效。",
+      "options": [
+        "lw t0, 3(s0)",
+        "sw t0, 12(s0)",
+        "lw t0, 12(s0)",
+        "lw t0, 16(s0)"
+      ],
+      "answer": 2,
+      "explanation": "A 的每個元素 4 Bytes，A[3] 位址＝A[0]＋3×4＝s0＋12；要「讀入」 t0，使用 lw t0, 12(s0)。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-58",
+      "sourceNo": 58,
+      "originalNo": 58,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RARS 的 RV32 模式中，標籤 A 的位址為 0x10010000，A 的第一個 32 位元元素值為 28。執行虛擬指令 la s0, A 後，s0 保存的內容為何？",
+      "options": [
+        "十進位資料值 28",
+        "位址 0x10010000",
+        "Word 大小 4",
+        "字元 A 的編碼"
+      ],
+      "answer": 1,
+      "explanation": "la（load address）把標籤 A 的位址放進 s0，因此內容是 0x10010000，不是 A[0] 的數值 28。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-59",
+      "sourceNo": 59,
+      "originalNo": 59,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RARS 的資料區中宣告 A: .word 6, 9, 12。下列哪一項正確描述此宣告的資料內容？",
+      "options": [
+        "三筆各 1 位元組的資料，值依序為 6、9、12",
+        "一筆 32 位元資料，其值為三個數字串接的 6912",
+        "三條會將暫存器設成 6、9、12 的可執行指令",
+        "三筆各 32 位元的連續資料，值依序為 6、9、12"
+      ],
+      "answer": 3,
+      "explanation": ".word 6, 9, 12 定義三個連續 Word；在 RV32 模式下每個 32 bits／4 Bytes，不會執行加法或載入指令。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-60",
+      "sourceNo": 60,
+      "originalNo": 60,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，s0 已保存某 32 位元記憶體資料的位址，該資料初值為 11。依序執行下列全部指令後，t0 與該記憶體資料的十進位值依序為何？假設讀取成功，期間沒有其他寫入。",
+      "options": [
+        "16、11",
+        "16、16",
+        "11、16",
+        "11、11"
+      ],
+      "answer": 0,
+      "explanation": "先 lw：t0＝11；再 addi：t0＝11＋5＝16。沒有 sw，所以記憶體仍維持 11。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-61",
+      "sourceNo": 61,
+      "originalNo": 61,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，s0 與 s1 分別保存兩個互不重疊、以 4 Bytes 對齊且可正常存取的 32 位元資料位置 A、B 的位址。若要將 A 的資料複製到 B，並保留 A、s0、s1，哪一組指令可對任意 A、B 及 t0 初始內容正確完成工作？允許改寫 t0。",
+      "options": [
+        "lw t0, 0(s1)\nsw t0, 0(s0)",
+        "sw t0, 0(s0)\nlw t0, 0(s1)",
+        "lw t0, 0(s0)\nsw t0, 0(s0)",
+        "lw t0, 0(s0)\nsw t0, 0(s1)"
+      ],
+      "answer": 3,
+      "explanation": "資料從 A 複製到 B：先 lw t0, 0(s0) 取出 A；再 sw t0, 0(s1) 寫入 B。s0、s1 與 A 都保持不變。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-62",
+      "sourceNo": 62,
+      "originalNo": 62,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，陣列 A 的元素均為 32 位元整數、每個占 4 Bytes，索引從 0 開始，初值為 {14, 9, 0}。s0 已保存 A[0] 的位址。依序執行下列全部指令後，A[2] 的十進位值為何？假設所有存取成功。",
+      "options": [
+        "0",
+        "23",
+        "14",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "t0＝A[0]＝14，t1＝A[1]＝9；t2＝14＋9＝23；sw t2, 8(s0) 寫入 A[2]（位移 2×4）。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-63",
+      "sourceNo": 63,
+      "originalNo": 63,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，s0＝4096，保存 32 位元整數陣列 A 的起始位址。A 的每個元素占 4 Bytes、索引從 0 開始，內容為 {4, 8, 12, 16, 20}；t0＝3，代表索引。依序執行下列全部指令後，t1、t2 的十進位值依序為何？假設存取成功。",
+      "options": [
+        "4108、16",
+        "4099、16",
+        "4108、12",
+        "12、16"
+      ],
+      "answer": 0,
+      "explanation": "索引 t0＝3。slli t1,t0,2 得位元組偏移 12；再加 s0＝4096 得位址 4108；lw 得 A[3]＝16。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-64",
+      "sourceNo": 64,
+      "originalNo": 64,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RARS 中，s0 已保存目標記憶體位置的位址，t0＝45，且 sw t0, 0(s0) 已成功執行。若要直接驗證記憶體確實被寫入 45，最適合進行哪項觀察？",
+      "options": [
+        "只檢查 t0 是否仍為 45",
+        "只檢查原始碼中的 sw 是否有語法上色",
+        "只檢查程式是否完成組譯",
+        "檢查 Data Segment／Memory View 中 s0 所指位址的 Word 內容"
+      ],
+      "answer": 3,
+      "explanation": "要驗證 store 是否生效，應在 RARS 的 Data Segment／Memory View 觀察 s0 指定地址的 Word＝45，而不只看暫存器。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-65",
+      "sourceNo": 65,
+      "originalNo": 65,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，s0＝5000。十進位位址 5000 與 5004 起始的兩筆 32 位元資料分別為 5、15。依序執行下列全部指令後，t0、t1、s0 的十進位值依序為何？假設所有存取成功，期間記憶體資料不變。",
+      "options": [
+        "5、5、5004",
+        "5、15、5004",
+        "15、15、5000",
+        "5、15、5000"
+      ],
+      "answer": 1,
+      "explanation": "第一行 t0＝Mem[5000]＝5；第二行 s0＝5004；第三行 t1＝Mem[5004]＝15，所以 (t0,t1,s0)＝(5,15,5004)。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-66",
+      "sourceNo": 66,
+      "originalNo": 66,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，若要在 x5 的有號整數值大於或等於 x6 時跳到標籤 Target，且在 x5 小於 x6 時繼續執行下一條指令，應使用哪一條分支指令？",
+      "options": [
+        "beq x5, x6, Target",
+        "blt x5, x6, Target",
+        "bge x5, x6, Target",
+        "bne x5, x6, Target"
+      ],
+      "answer": 2,
+      "explanation": "bge rs1, rs2, Target 在有號 rs1≥rs2 時跳轉，正符合 x5≥x6 的條件。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-67",
+      "sourceNo": 67,
+      "originalNo": 67,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，x5 的 32 位元內容為 0xFFFFFFFF，x6 為 0x00000001。執行 blt x5, x6, Target 時，下列判斷何者正確？",
+      "options": [
+        "分支成立，因為 blt 將兩者解讀為 −1 與 1",
+        "分支不成立，因為 blt 將兩者解讀為 4,294,967,295 與 1",
+        "分支成立，因為兩個暫存器的內容相等",
+        "分支不成立，因為 blt 只檢查兩個暫存器是否相等"
+      ],
+      "answer": 0,
+      "explanation": "blt 是有號比較。32 位元 0xFFFFFFFF 解讀為 −1，0x00000001＝1；−1＜1，所以分支成立。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-68",
+      "sourceNo": 68,
+      "originalNo": 68,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，每條指令均為 4 Bytes。x5＝x6＝6，標籤 Target 的位址為 0x2018。分別從 PC＝0x2000 的相同初始狀態執行 beq x5, x6, Target 與 bne x5, x6, Target，兩者執行後的下一個 PC 依序為何？不考慮例外。",
+      "options": [
+        "0x2004、0x2018",
+        "0x201C、0x2004",
+        "0x2018、0x2018",
+        "0x2018、0x2004"
+      ],
+      "answer": 3,
+      "explanation": "兩值相等。beq 條件成立 → PC＝Target＝0x2018；bne 不成立 → 順序下一指令 PC＝0x2000＋4＝0x2004。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-69",
+      "sourceNo": 69,
+      "originalNo": 69,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RISC-V 組合語言程式碼中，某條指令前寫有 Loop:。關於這個標籤本身，下列敘述何者正確？",
+      "options": [
+        "它是一個執行時自動遞增的整數變數",
+        "它是指令位置的符號名稱，本身不是可執行指令",
+        "它會讓 CPU 自動重複執行下一條指令",
+        "它本身是一條占用 4 Bytes 的無條件跳躍指令"
+      ],
+      "answer": 1,
+      "explanation": "Loop: 只是對所在指令位址命名，供分支或跳躍引用；標籤本身不會自動執行或占一條機器指令。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-70",
+      "sourceNo": 70,
+      "originalNo": 70,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "某 RV32I 程式的分支指令原位於 0x1040，目標標籤位於 0x1060。若整段程式一同搬移，使該分支與目標分別位於 0x3040、0x3060，且相對排列不變，PC 相對分支的位元組位移量如何變化？假設搬移後可正常執行。",
+      "options": [
+        "由 ＋32 Bytes 變成 ＋8,224 Bytes",
+        "由 ＋28 Bytes 變成 ＋32 Bytes",
+        "搬移前後都為 ＋32 Bytes",
+        "搬移前後都為 ＋28 Bytes"
+      ],
+      "answer": 2,
+      "explanation": "PC 相對位移＝目標位址−分支位址。原：0x1060−0x1040＝0x20＝32 Bytes；新：0x3060−0x3040 同樣是 32。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-71",
+      "sourceNo": 71,
+      "originalNo": 71,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，i、j、f、g、h 分別存於 x22、x23、x19、x20、x21。要對所有不溢位的輸入實作 if (i == j) f = g + h;，且 i 不等於 j 時保留 f 原值，下列空格應填哪條指令？",
+      "options": [
+        "beq x22, x23, Exit",
+        "blt x22, x23, Exit",
+        "bge x22, x23, Exit",
+        "bne x22, x23, Exit"
+      ],
+      "answer": 3,
+      "explanation": "要求 i==j 才執行加法，所以相反條件 i!=j 應直接跳 Exit。bne x22,x23,Exit 可跳過 add 保留 f 原值。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-72",
+      "sourceNo": 72,
+      "originalNo": 72,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "下列 RV32I 程式用來在兩條路徑中選擇一條，End 處只執行 nop。中間的 j End 主要有何作用？",
+      "options": [
+        "避免相等路徑執行後繼續落入 Else，將 x7 再改為 2",
+        "使 x5 與 x6 的內容自動交換",
+        "將 x7 的值寫入主記憶體",
+        "使最前面的 bne 改為在相等時跳轉"
+      ],
+      "answer": 0,
+      "explanation": "當 x5==x6 時，bne 不跳，設定 x7＝1；需要 j End 跳過 Else，否則還會執行 x7＝2，把結果覆寫。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-73",
+      "sourceNo": 73,
+      "originalNo": 73,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，從第一條開始執行下列完整程式，抵達 Exit 時停止追蹤。迴圈內的 addi x5, x5, 1 與 bge x5, x6, Exit 各執行幾次？",
+      "options": [
+        "addi 3 次，bge 3 次",
+        "addi 3 次，bge 4 次",
+        "addi 4 次，bge 4 次",
+        "addi 4 次，bge 5 次"
+      ],
+      "answer": 1,
+      "explanation": "檢查 x5＝1、2、3 時 bge 都不成立，分別做 3 次 x5＋1；第 4 次檢查 x5＝4，bge 成立後退出，所以 bge 4 次。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-74",
+      "sourceNo": 74,
+      "originalNo": 74,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，陣列 save 的元素皆為連續儲存的 32 位元整數，每個占 4 Bytes、索引從 0 開始，內容為 {7, 7, 7, 9}。執行前 x22＝0（索引 i）、x24＝7（比較值 k），x25 已保存 save[0] 位址。執行下列程式至 Exit 時，x22 的值與 lw 的執行次數依序為何？假設所有存取成功，陣列內容不變。",
+      "options": [
+        "3、4 次",
+        "3、3 次",
+        "4、4 次",
+        "4、5 次"
+      ],
+      "answer": 0,
+      "explanation": "索引 i＝0、1、2 時依序讀到 7，每次先做 lw 再令 i＋1；i＝3 時第 4 次 lw 讀到 9，bne 跳出且 i 不再增加。結果 i＝3、lw 4 次。",
+      "disputed": false
+    },
+    {
+      "id": "cpu-75",
+      "sourceNo": 75,
+      "originalNo": 75,
+      "must": false,
+      "chapter": "計算機組織 / RISC-V",
+      "source": "計算機組織 × RISC-V 期中考練習",
+      "question": "在 RV32I 中，虛擬指令 j Loop 會無條件跳到 Loop，且不保留可用的返回位址。它通常對應下列哪條基本指令？",
+      "options": [
+        "jal x1, Loop",
+        "beq x5, x6, Loop",
+        "jal x0, Loop",
+        "addi x0, x0, 0"
+      ],
+      "answer": 2,
+      "explanation": "無條件 j Loop 是常見的偽指令，通常展開為 jal x0, Loop；目的暫存器 x0 丟棄返回位址。",
+      "disputed": false
+    }
+  ],
+  "version": "2026-10-30",
+  "note": "原始兩份75題講義；廣域網路原題庫第15與18題具有原答案疑義，仍依原題庫標記計分。"
+}
