@@ -1,5 +1,5 @@
 /* CC 刷題星球：首次上線後離線可繼續使用（快取所有題庫與音樂） */
-const CACHE_NAME = 'cc-quiz-planet-v1-20261030';
+const CACHE_NAME = 'cc-quiz-planet-v2-20261031';
 const FILES = ['./','./index.html','./styles.css','./questions.js','./app.js','./manifest.webmanifest','./assets/water-fluid.mp3','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()));

@@ -113,15 +113,17 @@
       const q = lookup(id), status = questionStatus(q), hasChoice = Object.hasOwn(session.answers,id);
       const badge = q.must ? '<span class="must-badge">※必考</span>' : '';
       const source = q.must ? `原題 ${q.originalNo}` : (session.subject==='network' ? q.chapter : 'RISC-V');
+      const instructionBlock = q.code ? `<div class="instruction-label">⌘ 題目指令區塊</div><pre class="instruction-block"><code>${textSafe(q.code)}</code></pre>` : "";
       const options = session.choiceOrders[id].map((originalIdx,choiceIdx) => {
         const selected = session.answers[id] === originalIdx;
         const correct = session.submitted && originalIdx === q.answer;
         const incorrect = session.submitted && selected && !correct;
         const classes = ['option-label',selected?'selected':'',session.submitted?'locked':'',correct?'is-answer':'',incorrect?'is-incorrect-choice':''].filter(Boolean).join(' ');
         const choiceText = textSafe(q.options[originalIdx]);
+        const choiceIsCode = q.options[originalIdx].includes('\n');
         const checked = selected ? ' checked' : '';
         const disabled = session.submitted ? ' disabled' : '';
-        return `<label class="${classes}"><input type="radio" name="question-${id}" data-question="${id}" value="${originalIdx}"${checked}${disabled}><span class="option-letter">${'ABCD'[choiceIdx]}</span><span class="option-copy">${choiceText}</span></label>`;
+        return `<label class="${classes}"><input type="radio" name="question-${id}" data-question="${id}" value="${originalIdx}"${checked}${disabled}><span class="option-letter">${'ABCD'[choiceIdx]}</span><span class="option-copy ${choiceIsCode?'code-choice':''}">${choiceText}</span></label>`;
       }).join('');
       let review='';
       if (session.submitted) {
@@ -130,10 +132,10 @@
           review=`<div class="answer-review"><div class="review-title">✓ 答對了！正確答案：${aLetter}．${aText}</div></div>`;
         } else {
           const yourChoice = hasChoice ? `${letterOf(q,session.answers[id])}．${textSafe(q.options[session.answers[id]])}` : '未作答';
-          review=`<div class="answer-review"><div class="review-title">✕ ${hasChoice?'這題再複習一下':'本題未作答'}</div><p>你的答案：${yourChoice}</p><p><strong>正確答案：${aLetter}．${aText}</strong></p><p class="explanation"><strong>解題說明：</strong>${textSafe(q.explanation)}</p>${q.disputed?'<div class="disputed-note">⚠ 原始題庫答案存在疑義；本網站沿用原卷標示計分，請依解析理解正確觀念。</div>':''}</div>`;
+          review=`<div class="answer-review"><div class="review-title">✕ ${hasChoice?'這題再複習一下':'本題未作答'}</div><p>你的答案：${yourChoice}</p><p><strong>正確答案：${aLetter}．${aText}</strong></p><p class="explanation"><strong>${session.subject==='computer'?'老師原版解析：':'解題說明：'}</strong>${textSafe(q.explanation)}</p>${q.disputed?'<div class="disputed-note">⚠ 原始題庫答案存在疑義；本網站沿用原卷標示計分，請依解析理解正確觀念。</div>':''}</div>`;
         }
       }
-      lines.push(`<article id="q-${index+1}" class="question-card ${hasChoice?'is-answered ':''}${session.submitted?(status==='correct'?'is-correct':'is-wrong'):''}" tabindex="-1" aria-labelledby="heading-${index+1}"><div class="question-head"><span class="question-num">QUESTION ${String(index+1).padStart(2,'0')} / 75</span>${badge}<span class="chapter-badge">${textSafe(source)}</span></div><h3 id="heading-${index+1}">${textSafe(q.question)}</h3><div class="options-list">${options}</div>${review}</article>`);
+      lines.push(`<article id="q-${index+1}" class="question-card ${hasChoice?'is-answered ':''}${session.submitted?(status==='correct'?'is-correct':'is-wrong'):''}" tabindex="-1" aria-labelledby="heading-${index+1}"><div class="question-head"><span class="question-num">QUESTION ${String(index+1).padStart(2,'0')} / 75</span>${badge}<span class="chapter-badge">${textSafe(source)}</span></div><h3 id="heading-${index+1}">${textSafe(q.question)}</h3>${instructionBlock}<div class="options-list">${options}</div>${review}</article>`);
     });
     $('questionList').innerHTML=lines.join('');
   }

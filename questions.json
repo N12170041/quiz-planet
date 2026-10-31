@@ -1358,7 +1358,7 @@
       "originalNo": 1,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在典型的程式翻譯流程中，組譯器（Assembler）的主要工作為何？",
       "options": [
         "將機器碼還原為高階語言",
@@ -1367,8 +1367,9 @@
         "將機器碼轉換成電路設計圖"
       ],
       "answer": 1,
-      "explanation": "組合語言以助記符號描述機器指令；Assembler 將它翻成處理器可執行的機器碼。反組譯是相反方向。",
-      "disputed": false
+      "explanation": "組譯器將組合語言中的指令助記符與運算元，轉換成對應的機器碼。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-02",
@@ -1376,7 +1377,7 @@
       "originalNo": 2,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "兩款處理器都支援相同的乘法指令，但甲使用專用乘法器，乙使用多次加法完成乘法。這項差異主要屬於哪一層面？",
       "options": [
         "高階程式語言的語法",
@@ -1385,8 +1386,9 @@
         "計算機組織的內部實作"
       ],
       "answer": 3,
-      "explanation": "兩者「乘法指令」對軟體的功能相同，差在內部用專用乘法器或多次加法完成，屬於計算機組織／微架構。",
-      "disputed": false
+      "explanation": "是否提供乘法指令屬於架構規範；使用何種內部硬體完成乘法，則屬於計算機組織的實作差異。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-03",
@@ -1394,7 +1396,7 @@
       "originalNo": 3,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "分層抽象化（Abstraction）對電腦系統設計的主要幫助為何？",
       "options": [
         "讓各層透過明確介面合作，降低理解底層細節的負擔",
@@ -1403,8 +1405,9 @@
         "讓所有硬體元件具有相同的速度"
       ],
       "answer": 0,
-      "explanation": "每層只需依據公開介面使用下一層功能，例如高階語言不必直接管理電晶體的開關。",
-      "disputed": false
+      "explanation": "抽象化讓各層透過明確介面合作，隱藏內部實作細節，降低開發者必須同時處理的複雜度。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-04",
@@ -1412,7 +1415,7 @@
       "originalNo": 4,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在典型的 Load/Store 架構中，若兩個加法運算元都位於主記憶體，通常應如何完成加法？",
       "options": [
         "由 SSD 直接完成加法，再把結果送回 CPU",
@@ -1421,8 +1424,9 @@
         "使用加法指令直接對兩個主記憶體位置運算"
       ],
       "answer": 2,
-      "explanation": "典型 Load/Store 架構的算術指令在暫存器間運算：先 Load 兩筆資料，執行 add，再依需要 Store 結果。",
-      "disputed": false
+      "explanation": "Load/Store 架構的算術指令主要對暫存器中的資料運算，因此必須先載入運算元，再執行加法。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-05",
@@ -1430,7 +1434,7 @@
       "originalNo": 5,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "下列哪一項工作最直接屬於算術邏輯單元（ALU）的功能？",
       "options": [
         "對兩筆資料進行位元 AND 運算",
@@ -1439,8 +1443,9 @@
         "保存目前指令的記憶體位址"
       ],
       "answer": 0,
-      "explanation": "AND 是典型 ALU 邏輯運算；SSD 負責持久儲存，PC 記錄指令位址，控制單元負責控制訊號。",
-      "disputed": false
+      "explanation": "ALU 負責算術與邏輯運算，例如加減法、AND、OR、XOR 與比較等。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-06",
@@ -1448,7 +1453,7 @@
       "originalNo": 6,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "CPU 解碼指令後，需要產生 RegWrite、MemRead、MemWrite 等訊號。這些訊號主要由哪個單元產生？",
       "options": [
         "算術邏輯單元（ALU）",
@@ -1457,8 +1462,9 @@
         "控制單元（Control Unit）"
       ],
       "answer": 3,
-      "explanation": "RegWrite、MemRead、MemWrite 決定暫存器和記憶體的讀寫控制，由 Control Unit 依指令解碼產生。",
-      "disputed": false
+      "explanation": "控制單元依據指令解碼結果產生控制訊號，協調暫存器、ALU 與記憶體等元件運作。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-07",
@@ -1466,7 +1472,7 @@
       "originalNo": 7,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "假設系統採用位元組定址，每條指令固定為 32 位元。程式計數器（PC）目前指向位址 0x1000 的待執行指令。從該指令開始，連續依序執行三條指令，且沒有分支、跳躍或例外。接下來待執行指令的位址為何？",
       "options": [
         "0x1003",
@@ -1475,8 +1481,9 @@
         "0x1020"
       ],
       "answer": 2,
-      "explanation": "一條指令為 32 bits＝4 Bytes；三條共 3×4＝12 Bytes＝0x0C。下一 PC＝0x1000＋0x0C＝0x100C。",
-      "disputed": false
+      "explanation": "32 位元等於 4 位元組，每執行一條指令，順序位址增加 4。三條指令後為 0x1000＋12＝0x100C。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-08",
@@ -1484,7 +1491,7 @@
       "originalNo": 8,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "編譯器發現同時需要保留的變數太多，無法全部放入可用暫存器，因此將部分變數移至主記憶體。此現象稱為什麼？",
       "options": [
         "暫存器溢出（Register Spilling）",
@@ -1493,8 +1500,9 @@
         "分支跳躍（Branching）"
       ],
       "answer": 0,
-      "explanation": "暫存器數不足時，把部分活躍變數暫時放到記憶體，稱 register spilling，可能增加 Load/Store 成本。",
-      "disputed": false
+      "explanation": "暫存器溢出（Register Spilling）是將部分原本希望保存在暫存器的值改放至記憶體，可能增加載入與儲存操作。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-09",
@@ -1502,7 +1510,7 @@
       "originalNo": 9,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某文件已儲存至 SSD，但使用者後來的修改仍只存在 DRAM 中，尚未存檔。若突然斷電，最可能發生什麼情況？",
       "options": [
         "DRAM 保留修改內容，SSD 的舊版本消失",
@@ -1511,8 +1519,9 @@
         "SSD 保留已儲存版本，DRAM 中未存檔的修改遺失"
       ],
       "answer": 3,
-      "explanation": "DRAM 是揮發性，突然斷電將遺失尚未持久化的修改；SSD 保留已寫入的舊版本。",
-      "disputed": false
+      "explanation": "DRAM 是揮發性記憶體，斷電後無法保留資料；SSD 可保留先前已完成儲存的文件版本。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-10",
@@ -1520,7 +1529,7 @@
       "originalNo": 10,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "電腦採用「暫存器、快取、DRAM、SSD」的階層式設計，主要是為了處理哪一項工程取捨？",
       "options": [
         "存取速度、指令數量與處理器核心數",
@@ -1529,8 +1538,9 @@
         "每位元成本、指令長度與暫存器編號"
       ],
       "answer": 1,
-      "explanation": "越靠近 CPU 的記憶體通常越快、容量較小、每位元成本較高；階層式設計平衡三者。",
-      "disputed": false
+      "explanation": "各類儲存元件在速度、容量及每位元成本上各有優劣，階層式設計用來兼顧這些需求。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-11",
@@ -1538,7 +1548,7 @@
       "originalNo": 11,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在採用 IF（指令擷取）、ID（指令解碼）、EX（執行）、MEM（記憶體存取）、WB（寫回）的典型五階段 CPU 模型中，Load 指令「從資料記憶體讀出資料」主要發生在哪個階段？",
       "options": [
         "IF：指令擷取",
@@ -1547,8 +1557,9 @@
         "WB：寫回"
       ],
       "answer": 2,
-      "explanation": "IF 取「指令」，ID 解碼，EX 計算有效位址，MEM 從資料記憶體取出資料，WB 寫回暫存器。",
-      "disputed": false
+      "explanation": "EX 階段計算有效位址，MEM 階段讀取資料記憶體，WB 階段再將讀出的資料寫入目的暫存器。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-12",
@@ -1556,7 +1567,7 @@
       "originalNo": 12,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某處理器規格標示為「8 Cores、16 Threads」。下列解讀何者正確？",
       "options": [
         "處理器具有 16 個實體核心與 8 個邏輯處理器",
@@ -1565,8 +1576,9 @@
         "處理器具有 8 個實體核心，並提供 16 個邏輯處理器"
       ],
       "answer": 3,
-      "explanation": "Cores 通常是實體核心數；Threads 此處表示可同時呈現的邏輯處理器數，故 8 實體／16 邏輯。",
-      "disputed": false
+      "explanation": "Cores 指實體核心；此處的 Threads 指硬體執行緒所呈現的邏輯處理器，不能將 16 Threads 解讀為 16 個實體核心。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-13",
@@ -1574,7 +1586,7 @@
       "originalNo": 13,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "比較 SATA SSD 與 PCIe NVMe SSD 時，下列敘述何者正確？",
       "options": [
         "SATA SSD 採用揮發性儲存元件，因此斷電後無法保留資料",
@@ -1583,8 +1595,9 @@
         "SATA SSD 與 PCIe NVMe SSD 的差異主要在容量，傳輸介面不影響效能"
       ],
       "answer": 1,
-      "explanation": "NVMe 透過 PCIe，通常可提供比 SATA 更高的頻寬；真實速度仍取決於 SSD 規格、散熱與工作負載。",
-      "disputed": false
+      "explanation": "PCIe NVMe 可提供較高的傳輸頻寬與平行處理能力，但實際效能仍受裝置規格與存取工作負載影響。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-14",
@@ -1592,7 +1605,7 @@
       "originalNo": 14,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "使用者送出查詢後，直到完整結果顯示所經過的反應時間（Response Time），應包含哪些時間？",
       "options": [
         "僅包含 CPU 實際執行該任務的時間",
@@ -1601,8 +1614,9 @@
         "僅包含 CPU 解碼與執行算術指令的時間"
       ],
       "answer": 1,
-      "explanation": "反應時間是使用者感受到的整體經過時間，不是只有 CPU 計算時間；還包括排程、磁碟或網路 I/O 等待。",
-      "disputed": false
+      "explanation": "反應時間衡量從任務開始到完成的總經過時間，包含 CPU 處理、I/O 等待與排程等待等，不只 CPU 執行時間。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-15",
@@ -1610,7 +1624,7 @@
       "originalNo": 15,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某伺服器升級後，每秒完成的請求數由 800 增至 1,200，但單一請求的平均反應時間維持不變。下列判斷何者正確？",
       "options": [
         "吞吐量不變，單一請求的平均反應時間縮短",
@@ -1619,8 +1633,9 @@
         "吞吐量提高，單一請求的平均反應時間不變"
       ],
       "answer": 3,
-      "explanation": "吞吐量比較：1200÷800＝1.5，增加 50%；題目已明示單一請求平均反應時間不變。",
-      "disputed": false
+      "explanation": "每秒完成的請求數是吞吐量指標；題目已明確指出單一請求平均反應時間不變，因此不能將吞吐量提升解讀為延遲縮短。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-16",
@@ -1628,7 +1643,7 @@
       "originalNo": 16,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "同一程式在優化前需執行 30 秒，優化後需 20 秒。以優化前為基準，其加速比（Speedup）為何？",
       "options": [
         "1.5",
@@ -1637,8 +1652,9 @@
         "2.0"
       ],
       "answer": 0,
-      "explanation": "Speedup＝優化前時間÷優化後時間＝30÷20＝1.5 倍。不要把「時間減少 33.3%」誤當加速比。",
-      "disputed": false
+      "explanation": "加速比＝優化前執行時間／優化後執行時間＝30／20＝1.5。執行時間縮短比例則為（30－20）／30，約 33.3%，兩者不可混用。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-17",
@@ -1646,7 +1662,7 @@
       "originalNo": 17,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某 CPU 的固定時脈頻率為 4 GHz，其時脈週期為何？",
       "options": [
         "4 ns",
@@ -1655,8 +1671,9 @@
         "0.025 ns"
       ],
       "answer": 2,
-      "explanation": "時脈週期 T＝1/f＝1/(4×10⁹) 秒＝0.25×10⁻⁹ 秒＝0.25 ns。",
-      "disputed": false
+      "explanation": "時脈週期＝1／時脈頻率＝1／（4×10⁹）秒＝0.25×10⁻⁹ 秒＝0.25 ns。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-18",
@@ -1664,7 +1681,7 @@
       "originalNo": 18,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "CPU 效能公式中的指令總數 IC（Instruction Count），主要指的是什麼？",
       "options": [
         "該次程式執行實際執行的機器指令總數",
@@ -1673,8 +1690,9 @@
         "處理器指令集規格中定義的指令總數"
       ],
       "answer": 0,
-      "explanation": "IC 是這次執行「動態」發生的機器指令條數；與程式碼行數或 ISA 的指令種類數不同。",
-      "disputed": false
+      "explanation": "IC 是該次程式執行實際執行的動態機器指令總數。迴圈中的指令每執行一次就須計入，並非只計原始碼行數或不同指令種類。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-19",
@@ -1682,7 +1700,7 @@
       "originalNo": 19,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某程式的動態指令中，算術指令占 50%、記憶體指令占 30%、分支指令占 20%，各類平均每指令時脈週期數（CPI）分別為 1、3、2。該程式的加權平均 CPI 為何？",
       "options": [
         "2.0",
@@ -1691,8 +1709,9 @@
         "1.8"
       ],
       "answer": 3,
-      "explanation": "加權 CPI＝0.50×1＋0.30×3＋0.20×2＝0.50＋0.90＋0.40＝1.80。各比例加總應為 100%。",
-      "disputed": false
+      "explanation": "平均 CPI＝0.5×1＋0.3×3＋0.2×2＝0.5＋0.9＋0.4＝1.8。權重須使用動態指令占比，而非三類 CPI 的直接算術平均。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-20",
@@ -1700,7 +1719,7 @@
       "originalNo": 20,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某處理器執行一段程式時，量得平均每指令時脈週期數（CPI）為 0.5。下列解讀何者正確？",
       "options": [
         "每條指令的執行延遲都是半個時脈週期",
@@ -1709,8 +1728,9 @@
         "處理器的時脈頻率必須是 0.5 GHz"
       ],
       "answer": 2,
-      "explanation": "CPI＝總時脈週期數÷完成指令數＝0.5，因此平均 IPC＝1/CPI＝2 條／週期；不代表單條指令延遲只有半個週期。",
-      "disputed": false
+      "explanation": "對同一量測範圍，IPC＝1／CPI＝2，表示平均每個時脈週期完成 2 條指令。多發射或超純量處理器的平均 CPI 可以小於 1。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-21",
@@ -1718,7 +1738,7 @@
       "originalNo": 21,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某程式實際執行 6×10⁸ 條機器指令，平均每指令時脈週期數（CPI）為 2，CPU 以固定 3 GHz 運作。依 CPU 效能公式，其 CPU 執行時間為何？",
       "options": [
         "0.1 秒",
@@ -1727,8 +1747,9 @@
         "0.4 秒"
       ],
       "answer": 3,
-      "explanation": "CPU 時間＝IC×CPI÷時脈頻率＝(6×10⁸×2)÷(3×10⁹)＝0.4 秒。",
-      "disputed": false
+      "explanation": "CPU Time＝IC×CPI／Clock Rate＝（6×10⁸×2）／（3×10⁹）＝0.4 秒。此數值是 CPU 執行時間，不能直接當成包含 I/O 與排程等待的總反應時間。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-22",
@@ -1736,7 +1757,7 @@
       "originalNo": 22,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "同一程式在 CPU A、B 上實際執行的機器指令總數（IC）相同。A 的固定時脈為 3 GHz、平均每指令時脈週期數（CPI）為 2；B 的固定時脈為 2 GHz、平均 CPI 為 1。以 CPU 執行時間的倒數定義效能，下列比較何者正確？",
       "options": [
         "A 的效能約為 B 的 1.50 倍",
@@ -1745,8 +1766,9 @@
         "B 的效能約為 A 的 2.00 倍"
       ],
       "answer": 1,
-      "explanation": "相同 IC 下：T_A＝IC×2/3，T_B＝IC×1/2；T_A/T_B＝(2/3)/(1/2)＝4/3≈1.33。B 較快，效能是 A 的約 1.33 倍。",
-      "disputed": false
+      "explanation": "IC 相同時，比較 CPI／時脈即可。T_A＝IC×2／（3×10⁹），T_B＝IC／（2×10⁹）；效能 B／效能 A＝T_A／T_B＝4／3。因此 B 的效能約為 A 的 1.33 倍。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-23",
@@ -1754,7 +1776,7 @@
       "originalNo": 23,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在同一顆固定時脈的 CPU 上執行相同工作，編譯器優化後，動態機器指令總數（IC）變為優化前的 0.8 倍，平均每指令時脈週期數（CPI）變為優化前的 1.5 倍。優化後的 CPU 執行時間如何變化？",
       "options": [
         "變為原本的 0.8 倍，減少 20%",
@@ -1763,8 +1785,9 @@
         "變為原本的 1.5 倍，增加 50%"
       ],
       "answer": 2,
-      "explanation": "時脈不變時，時間 ∝ IC×CPI。新／舊時間＝0.8×1.5＝1.2，因此增加 20%（反而變慢）。",
-      "disputed": false
+      "explanation": "時脈不變時，時間比＝IC 比×CPI 比＝0.8×1.5＝1.2，表示執行時間增加 20%。只降低 IC 不保證整體效能提升。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-24",
@@ -1772,7 +1795,7 @@
       "originalNo": 24,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在動態機器指令總數（IC）與時脈頻率不變的條件下，快取未命中造成額外等待週期增加，最直接影響 CPU 效能公式中的哪個因子？其中 CPI 代表平均每指令時脈週期數。",
       "options": [
         "IC 下降",
@@ -1781,8 +1804,9 @@
         "平均 CPI 上升"
       ],
       "answer": 3,
-      "explanation": "快取未命中會增加等待的時脈週期，若 IC 和頻率固定，最直接使平均 CPI 變高。",
-      "disputed": false
+      "explanation": "額外等待增加總時脈週期數；IC 不變時，CPI＝總週期數／IC 因而上升。此處不是機器指令數增加，也不是時脈週期長度改變。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-25",
@@ -1790,7 +1814,7 @@
       "originalNo": 25,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "對某固定工作量程式進行優化：占原本執行時間 60% 的部分，優化後只需該部分原本時間的三分之一；其餘 40% 的執行時間不變，且忽略額外開銷。依 Amdahl 定律，整體加速比（優化前總時間／優化後總時間）約為多少？",
       "options": [
         "1.67",
@@ -1799,8 +1823,9 @@
         "1.20"
       ],
       "answer": 0,
-      "explanation": "Amdahl：新時間／舊時間＝不可改善 0.4＋可改善 0.6×(1/3)＝0.6；整體 Speedup＝1/0.6≈1.67。",
-      "disputed": false
+      "explanation": "整體加速比＝1／［（1－f）＋f／s］＝1／（0.4＋0.6／3）＝1／0.6≈1.67。局部加速 3 倍並不代表整體也加速 3 倍。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-26",
@@ -1808,7 +1833,7 @@
       "originalNo": 26,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某固定工作量程式原本執行時間中，有 25% 的部分完全無法加速，其餘 75% 可持續改善。假設沒有額外開銷，當可改善部分的執行時間趨近於零時，整體加速比（優化前總時間／優化後總時間）的理論上限為何？",
       "options": [
         "1.33",
@@ -1817,8 +1842,9 @@
         "無上限"
       ],
       "answer": 1,
-      "explanation": "即使可改善 75% 所需時間趨近 0，仍有 25% 無法縮短。上限 Speedup＝1/0.25＝4 倍。",
-      "disputed": false
+      "explanation": "Amdahl 定律的極限加速比＝1／未改善時間比例＝1／0.25＝4。即使其餘部分趨近瞬間完成，原本 25% 的時間仍須保留。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-27",
@@ -1826,7 +1852,7 @@
       "originalNo": 27,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "相較於以十個接近的電壓區間直接表示十進位數字，數位電路採用二進位的主要工程理由為何？",
       "options": [
         "高、低兩種邏輯狀態較容易可靠區分並保留容錯空間",
@@ -1835,8 +1861,9 @@
         "二進位能以一個位元直接表示十種不同數值"
       ],
       "answer": 0,
-      "explanation": "二進位使用兩種可分辨的電壓／邏輯狀態，讓電路較容易設計雜訊容限；不代表完全免疫雜訊。",
-      "disputed": false
+      "explanation": "以高、低兩種邏輯狀態表示資料，比精確區分十個電壓區間更容易設計可靠的判讀電路，也較容易保留抗雜訊的容錯空間。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-28",
@@ -1844,7 +1871,7 @@
       "originalNo": 28,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "將 8 位元二進位數 10110110 視為無號整數，其十進位值為何？",
       "options": [
         "178",
@@ -1853,8 +1880,9 @@
         "182"
       ],
       "answer": 3,
-      "explanation": "依位元權重換算：10110110₂＝128＋32＋16＋4＋2＝182。最高位在「無號」表示下仍是 +128。",
-      "disputed": false
+      "explanation": "無號整數各位元權重皆為非負值，10110110＝128＋32＋16＋4＋2＝182。若解讀為二補數有號整數則為 −74，但本題已明確指定無號。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-29",
@@ -1862,7 +1890,7 @@
       "originalNo": 29,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "十六進位數 0x6D 對應的完整 8 位元二進位表示為何？",
       "options": [
         "11010110",
@@ -1871,8 +1899,9 @@
         "11010011"
       ],
       "answer": 1,
-      "explanation": "十六進位 6＝0110，D＝1101；每個十六進位數字對應 4 bits，合併為 0110 1101。",
-      "disputed": false
+      "explanation": "每一個十六進位數字對應 4 個位元。6 對應 0110，D 對應 1101，合併後為 01101101。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-30",
@@ -1880,7 +1909,7 @@
       "originalNo": 30,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某資料欄位以 12 位元無號整數表示數值，其可表示的十進位整數範圍為何？",
       "options": [
         "0 至 4,095",
@@ -1889,8 +1918,9 @@
         "−4,096 至 4,095"
       ],
       "answer": 0,
-      "explanation": "n 位元無號整數的範圍為 0～(2ⁿ−1)。n＝12 時，2¹²−1＝4095。",
-      "disputed": false
+      "explanation": "n 位元無號整數範圍為 0 至 2ⁿ−1。因此 12 位元可表示 0 至 2¹²−1＝4,095。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-31",
@@ -1898,7 +1928,7 @@
       "originalNo": 31,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "使用 8 位元二補數表示有號整數時，其可表示的十進位整數範圍為何？",
       "options": [
         "−127 至 127",
@@ -1907,8 +1937,9 @@
         "0 至 255"
       ],
       "answer": 2,
-      "explanation": "n 位元二補數範圍為 −2ⁿ⁻¹～(2ⁿ⁻¹−1)。n＝8 得 −128～127。",
-      "disputed": false
+      "explanation": "n 位元二補數範圍為 −2ⁿ⁻¹ 至 2ⁿ⁻¹−1。8 位元的範圍是 −128 至 127，只有一種零的表示，因此負數比正數多一個。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-32",
@@ -1916,7 +1947,7 @@
       "originalNo": 32,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "十進位整數 −37 的 8 位元二補數表示為何？",
       "options": [
         "10100101",
@@ -1925,8 +1956,9 @@
         "00100101"
       ],
       "answer": 1,
-      "explanation": "先寫 +37＝00100101；逐位反相為 11011010；再加 1，得到 −37 的二補數 11011011。",
-      "disputed": false
+      "explanation": "＋37 的 8 位元表示為 00100101，逐位元反相得到 11011010，再加 1 得到 11011011。也可驗證 256−37＝219，219 的二進位為 11011011。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-33",
@@ -1934,7 +1966,7 @@
       "originalNo": 33,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "使用同一個 n 位元加法器實作二補數減法 A−B，只保留結果的低 n 位元。下列哪個運算式能得到相同的 n 位元結果？其中 ~B 表示將 B 的 n 個位元逐位反相。",
       "options": [
         "A＋~B",
@@ -1943,8 +1975,9 @@
         "~A＋B＋1"
       ],
       "answer": 2,
-      "explanation": "二補數減法 A−B＝A＋(−B)，而 −B 在 n 位元下是 ~B＋1，因此公式為 A＋~B＋1（只保留低 n 位元）。",
-      "disputed": false
+      "explanation": "B 的二補數取負可由 ~B＋1 得到，因此 A−B 的低 n 位元等於 A＋~B＋1 的低 n 位元。這是以同一套加法器實作加、減法的基礎；結果是否有號溢位仍須另外判斷。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-34",
@@ -1952,7 +1985,7 @@
       "originalNo": 34,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "以 8 位元二補數進行有號加法 90＋70，只保留結果的低 8 位元。將保留的位元重新解讀為二補數有號整數，下列何者正確？",
       "options": [
         "結果位元為 10100000，解讀為 −96，發生有號溢位",
@@ -1961,8 +1994,9 @@
         "結果位元為 10100000，解讀為 −96，未發生有號溢位"
       ],
       "answer": 0,
-      "explanation": "90＋70＝160，超出 8 位元有號上限 127。160 的低 8 bits＝10100000，以二補數解讀：160−256＝−96，故有號溢位。",
-      "disputed": false
+      "explanation": "數學結果為 160，超過 8 位元二補數上限 127。低 8 位元是 10100000，解讀為 160−256＝−96；兩個正數相加得到負數，表示有號溢位。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-35",
@@ -1970,7 +2004,7 @@
       "originalNo": 35,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "8 位元加法器執行 11111111＋00000001，僅保留低 8 位元結果。若同時檢查最高位向外進位（Carry-out）與二補數有號溢位（Overflow），下列何者正確？",
       "options": [
         "結果為 00000000，Carry-out＝0，Overflow＝1",
@@ -1979,8 +2013,9 @@
         "結果為 11111111，Carry-out＝0，Overflow＝0"
       ],
       "answer": 1,
-      "explanation": "0xFF＋0x01＝0x100；保留低 8 bits＝0x00，向外 Carry-out＝1。若解讀有號：−1＋1＝0，未超過 −128～127，Overflow＝0。",
-      "disputed": false
+      "explanation": "位元相加為 1 00000000，所以低 8 位元為 00000000，Carry-out＝1。以二補數解讀則為 −1＋1＝0，結果可表示，因此 Overflow＝0。最高位進位與有號溢位不能混為一談。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-36",
@@ -1988,7 +2023,7 @@
       "originalNo": 36,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某 8 位元資料 x＝0xA6。若要保留低 4 位元並將高 4 位元清為 0，執行位元 AND 運算 x & 0x0F 後，結果為何？",
       "options": [
         "0xAF",
@@ -1997,8 +2032,9 @@
         "0x06"
       ],
       "answer": 3,
-      "explanation": "0xA6＝1010 0110；0x0F＝0000 1111，AND 後只保留低四位 0110＝0x06。",
-      "disputed": false
+      "explanation": "0xA6＝10100110，0x0F＝00001111。逐位元 AND 後為 00000110，即 0x06；遮罩中的 1 保留對應位元，0 將對應位元清除。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-37",
@@ -2006,7 +2042,7 @@
       "originalNo": 37,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某 8 位元資料 x 的位元由右至左編號為 0 至 7。若只想反轉位元 5，並保留其他位元不變，應使用下列哪一個運算式？其中 &、|、^ 分別表示位元 AND、OR、XOR。",
       "options": [
         "x ^ 0x20",
@@ -2015,8 +2051,9 @@
         "x ^ 0x10"
       ],
       "answer": 0,
-      "explanation": "位元 5 的遮罩為 2⁵＝32＝0x20；XOR 1 會翻轉對應位，其餘位 XOR 0 不變，故 x ^ 0x20。",
-      "disputed": false
+      "explanation": "位元 5 的遮罩是 2⁵＝32＝0x20。與 1 做 XOR 可反轉對應位元，與 0 做 XOR 則維持原值，因此 x ^ 0x20 能只反轉位元 5。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-38",
@@ -2024,7 +2061,7 @@
       "originalNo": 38,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "對 8 位元資料 10010110 分別執行「邏輯右移 2 位」與「算術右移 2 位」，兩者都保留 8 位元；算術右移以原最高位補入。兩種結果依序為何？",
       "options": [
         "11100101、00100101",
@@ -2033,8 +2070,9 @@
         "11100101、11100101"
       ],
       "answer": 2,
-      "explanation": "原值 10010110。邏輯右移補 0→00100101；算術右移複製原符號位 1→11100101。",
-      "disputed": false
+      "explanation": "邏輯右移在左側補 0，得到 00100101。算術右移複製原最高位 1，在左側補 1，得到 11100101。兩種運算都捨棄原本最右側的兩個位元。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-39",
@@ -2042,7 +2080,7 @@
       "originalNo": 39,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "IEEE 754 的 32 位元單精度浮點數，其儲存格式中的符號欄位、指數欄位與小數欄位，分別占多少位元？",
       "options": [
         "1、7、24",
@@ -2051,8 +2089,9 @@
         "2、8、22"
       ],
       "answer": 1,
-      "explanation": "IEEE 754 單精度共 32 bits＝符號 1＋指數 8＋小數（fraction）23。",
-      "disputed": false
+      "explanation": "IEEE 754 單精度格式由 1 位元符號、8 位元指數及 23 位元小數欄位組成，共 32 位元。正規化數的有效數另有隱含的前導 1，但它不占這 23 個儲存位元。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-40",
@@ -2060,7 +2099,7 @@
       "originalNo": 40,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某晶片團隊希望以 RISC-V 為基礎，加入符合特定演算法需求的自訂指令。這主要運用了 RISC-V 的哪項設計特性？",
       "options": [
         "所有指令都必須在一個時脈週期內完成",
@@ -2069,8 +2108,9 @@
         "指令集具有可擴充性，可加入專用運算指令"
       ],
       "answer": 3,
-      "explanation": "RISC-V 是可擴充 ISA，可在基本指令外加入標準或自訂擴充，以支援特定運算。",
-      "disputed": false
+      "explanation": "RISC-V 採用模組化且可擴充的設計，允許在適當的自訂編碼空間加入專用指令。自訂指令的延遲仍取決於實作，並不保證一個時脈週期完成。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-41",
@@ -2078,7 +2118,7 @@
       "originalNo": 41,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在標準 RISC-V RV32I 基本整數指令集中，整數暫存器的編號範圍及每個暫存器的架構寬度為何？",
       "options": [
         "x0 至 x15，每個 32 位元",
@@ -2087,8 +2127,9 @@
         "x1 至 x32，每個 32 位元"
       ],
       "answer": 1,
-      "explanation": "RV32I 的整數暫存器為 x0～x31，共 32 個，每個架構寬度 32 bits；x0 的值固定為 0。",
-      "disputed": false
+      "explanation": "RV32I 定義 x0 至 x31，共 32 個整數暫存器，每個寬度為 32 位元。x0 具有固定讀出為零的特殊行為，但仍列入這 32 個架構暫存器。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-42",
@@ -2096,7 +2137,7 @@
       "originalNo": 42,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，已知 x6＝9，依序執行下列兩條指令。執行完成後，x0 與 x7 的十進位值依序為何？",
       "options": [
         "5、14",
@@ -2105,8 +2146,10 @@
         "0、14"
       ],
       "answer": 2,
-      "explanation": "第一行 addi x0, x0, 5 對 x0 的寫入被忽略，所以 x0＝0；第二行 x7＝x0＋x6＝0＋9＝9。",
-      "disputed": false
+      "explanation": "x0 的讀出值永遠是 0，對 x0 的寫入會被捨棄。因此第一條指令不會讓 x0 變成 5；第二條實際計算 0＋9，故 x0＝0、x7＝9。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "addi x0, x0, 5\nadd x7, x0, x6"
     },
     {
       "id": "cpu-43",
@@ -2114,7 +2157,7 @@
       "originalNo": 43,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，執行前 x5＝3，依序執行下列指令。依標準 ABI 暫存器別名，x6 最後的十進位值為何？",
       "options": [
         "20",
@@ -2123,8 +2166,10 @@
         "2"
       ],
       "answer": 0,
-      "explanation": "RISC-V ABI 中 t0 是 x5 的別名。先讓 x5＝18，再執行 x6＝x5＋2＝20；不使用最初 x5＝3。",
-      "disputed": false
+      "explanation": "依 RISC-V 標準 ABI，t0 與 x5 是同一個架構暫存器的兩種名稱。第一條指令將 x5 改成 18，第二條得到 x6＝18＋2＝20。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "addi t0, x0, 18\naddi x6, x5, 2"
     },
     {
       "id": "cpu-44",
@@ -2132,7 +2177,7 @@
       "originalNo": 44,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，執行前 x6＝9、x7＝14。執行 sub x5, x6, x7 後，將 x5 視為 32 位元二補數有號整數，其十進位值為何？",
       "options": [
         "5",
@@ -2141,8 +2186,9 @@
         "−5"
       ],
       "answer": 3,
-      "explanation": "sub x5, x6, x7 代表 x5＝x6−x7＝9−14＝−5；RV32I 以 32 位元二補數保存。",
-      "disputed": false
+      "explanation": "sub rd, rs1, rs2 計算第一來源減去第二來源，結果寫入 rd。因此 x5＝x6−x7＝9−14＝−5；來源暫存器的順序不可顛倒。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-45",
@@ -2150,7 +2196,7 @@
       "originalNo": 45,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，變數 g、h、i 分別存於 x10、x11、x12，要計算 f＝g＋h−i，並將 f 寫入 x13。允許使用 t0 暫存中間結果，且須保留 x10、x11、x12。下列哪一組指令正確？假設運算不溢位。",
       "options": [
         "add t0, x10, x11\nsub x13, x12, t0",
@@ -2159,8 +2205,9 @@
         "add t0, x11, x12\nsub x13, t0, x10"
       ],
       "answer": 1,
-      "explanation": "先 add t0, x10, x11 得 g＋h；再 sub x13, t0, x12 得 (g＋h)−i。來源暫存器 x10、x11、x12 不會被改動。",
-      "disputed": false
+      "explanation": "先以 add t0, x10, x11 得到 g＋h，再以 sub x13, t0, x12 得到（g＋h）−i。兩條指令都不會改寫三個來源暫存器。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-46",
@@ -2168,7 +2215,7 @@
       "originalNo": 46,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RISC-V 指令 addi x5, x6, 7 中，立即數 7 的資料來源為何？",
       "options": [
         "常數 7 直接編碼在指令的立即數欄位中",
@@ -2177,8 +2224,9 @@
         "從目的暫存器 x5 讀取的原始數值"
       ],
       "answer": 0,
-      "explanation": "addi 的最後一個操作數是立即數（immediate），本題的常數 7 直接在機器指令的立即數欄位中。",
-      "disputed": false
+      "explanation": "立即數是直接編碼在指令中的常數，不是暫存器編號。因此此指令把 x6 的值加上常數 7，並非讀取 x7 作為加數。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-47",
@@ -2186,7 +2234,7 @@
       "originalNo": 47,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，要將 x6 的值減去常數 12，結果寫入 x5，且不改變 x6。下列哪條基本指令可完成此工作？",
       "options": [
         "addi x5, x6, 12",
@@ -2195,8 +2243,9 @@
         "addi x5, x6, -12"
       ],
       "answer": 3,
-      "explanation": "用 addi 也能做減法：x5＝x6＋(−12)；不會改動來源暫存器 x6。",
-      "disputed": false
+      "explanation": "addi 允許負的立即數，減去 12 可改寫為加上 −12。−12 可由 addi 的有號立即數表示，因此不需要另設 subi 基本指令。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-48",
@@ -2204,7 +2253,7 @@
       "originalNo": 48,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，從第一條開始依序執行下列全部指令。最後 x6、x7 的十進位值依序為何？",
       "options": [
         "6、4",
@@ -2213,8 +2262,10 @@
         "6、10"
       ],
       "answer": 2,
-      "explanation": "依序：x5＝8 → x6＝8＋4＝12 → x5 改為 2 → x7＝12−2＝10，故 (x6,x7)＝(12,10)。",
-      "disputed": false
+      "explanation": "第二條執行時 x5＝8，因此 x6＝12。第三條雖將 x5 改為 2，並不會回頭改變 x6 已保存的值。最後 x7＝12−2＝10。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "addi x5, x0, 8\naddi x6, x5, 4\naddi x5, x0, 2\nsub x7, x6, x5"
     },
     {
       "id": "cpu-49",
@@ -2222,7 +2273,7 @@
       "originalNo": 49,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，已知 x5＝0x00000120、x6＝0x0000000A。執行 or x7, x5, x6 後，x7 的 32 位元十六進位值為何？",
       "options": [
         "0x00000000",
@@ -2231,8 +2282,9 @@
         "0x0000000A"
       ],
       "answer": 1,
-      "explanation": "位元 OR 只要任一位為 1，結果就是 1。0x120 | 0x00A＝0x12A，補足 32 bits：0x0000012A。",
-      "disputed": false
+      "explanation": "or 是逐位元 OR，只要任一來源對應位元為 1，結果該位元就是 1。0x00000120 OR 0x0000000A＝0x0000012A。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-50",
@@ -2240,7 +2292,7 @@
       "originalNo": 50,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，x5 原本可以是任意 32 位元資料。執行 xor x5, x5, x5 後，x5 的值為何？",
       "options": [
         "0x00000000",
@@ -2249,8 +2301,9 @@
         "僅將 x5 的最高位反轉"
       ],
       "answer": 0,
-      "explanation": "每一位 b XOR b＝0，因此 x5 ^ x5 對任意 32 位元原值均為 0x00000000。",
-      "disputed": false
+      "explanation": "每個位元與自己做 XOR 的結果都是 0。指令使用執行前 x5 的值作為兩個來源，再將全零結果寫回 x5，因此不需要知道原始內容。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-51",
@@ -2258,7 +2311,7 @@
       "originalNo": 51,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，已知 x6＝3、x7＝2。比較分別從此初始狀態執行的兩條指令：sll x5, x6, x7 與 slli x5, x6, 7。兩者所得 x5 的十進位值依序為何？",
       "options": [
         "384、12",
@@ -2267,8 +2320,9 @@
         "12、384"
       ],
       "answer": 3,
-      "explanation": "sll 的位移量來自 x7＝2：3×2²＝12；slli 的位移量是指令中的常數 7：3×2⁷＝384。",
-      "disputed": false
+      "explanation": "sll 的第三個運算元是暫存器，因此依 x7 的值 2 左移，得到 3×2²＝12。slli 的第三個運算元是立即位移量 7，得到 3×2⁷＝384。兩者都未超出 32 位元範圍。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-52",
@@ -2276,7 +2330,7 @@
       "originalNo": 52,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，已知 x6＝0x40000001。執行 slli x5, x6, 2，只保留 32 位元結果。x5 的十六進位值為何？",
       "options": [
         "0x00000001",
@@ -2285,8 +2339,9 @@
         "0x40000004"
       ],
       "answer": 2,
-      "explanation": "0x40000001 左移 2 位等於 0x100000004；但 RV32I 只保留低 32 bits，因此結果為 0x00000004。",
-      "disputed": false
+      "explanation": "邏輯左移 2 位時，右側補 0，超出 32 位元的高位被捨棄。0x40000001×4＝0x100000004，保留低 32 位元得到 0x00000004。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-53",
@@ -2294,7 +2349,7 @@
       "originalNo": 53,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某 RV32I 系統採用位元組定址（Byte Addressing）。一筆 32 位元 Word 資料從十進位位址 1024 開始連續儲存。這筆資料占用的最後一個位元組位址為何？",
       "options": [
         "1024",
@@ -2303,8 +2358,9 @@
         "1055"
       ],
       "answer": 1,
-      "explanation": "一個 32-bit Word＝4 Bytes，占位址 1024、1025、1026、1027，因此最後位址為 1024＋4−1＝1027。",
-      "disputed": false
+      "explanation": "32 位元 Word 占 4 Bytes；位元組定址下依序占用 1024、1025、1026、1027。因此最後一個位元組位址是 1027；1028 是下一筆連續 Word 的起始位址。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-54",
@@ -2312,7 +2368,7 @@
       "originalNo": 54,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，s0 的十進位值為 1000。執行 lw t0, 12(s0) 時，實際存取的有效位址（Effective Address）為何？假設此位址可正常讀取。",
       "options": [
         "12",
@@ -2321,8 +2377,9 @@
         "1012"
       ],
       "answer": 3,
-      "explanation": "lw t0, 12(s0) 使用 Base＋Offset 定址：有效位址＝s0＋12＝1000＋12＝1012。",
-      "disputed": false
+      "explanation": "有效位址＝基底暫存器的值＋位移量＝1000＋12＝1012。lw 的位移量已是位元組數，不會再自動乘以 4。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-55",
@@ -2330,7 +2387,7 @@
       "originalNo": 55,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，執行前 s0＝2048、t0＝9，從十進位位址 2048 開始的 32 位元記憶體資料為 73。執行 lw t0, 0(s0) 後，下列何者正確？假設讀取成功。",
       "options": [
         "t0＝73，s0＝2048，原記憶體資料仍為 73",
@@ -2339,8 +2396,9 @@
         "t0＝9，s0＝2048，原記憶體資料變為 9"
       ],
       "answer": 0,
-      "explanation": "lw 把記憶體位址 2048 的 Word（73）載入 t0；不會遞增 s0，也不會更動原記憶體。",
-      "disputed": false
+      "explanation": "lw 將記憶體資料載入目的暫存器，所以 t0 變為 73。基底 s0 不會自動改變，單純讀取也不會改寫原記憶體資料。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-56",
@@ -2348,7 +2406,7 @@
       "originalNo": 56,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，執行前 s0＝3000、t1＝36，從十進位位址 3004 開始的 32 位元記憶體資料為 8。執行 sw t1, 4(s0) 後，下列何者正確？假設寫入成功。",
       "options": [
         "位址 3004 的資料仍為 8，t1＝8，s0＝3000",
@@ -2357,8 +2415,9 @@
         "位址 3004 的資料變為 36，t1＝36，s0＝3004"
       ],
       "answer": 2,
-      "explanation": "sw t1, 4(s0) 把 t1＝36 寫到位址 3000＋4＝3004；sw 不會自動修改 t1 或 s0。",
-      "disputed": false
+      "explanation": "sw 的第一個運算元 t1 是資料來源。有效位址為 3000＋4＝3004，因此將 36 寫入該位置；t1 不會被清除，s0 也不會自動增加。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-57",
@@ -2366,7 +2425,7 @@
       "originalNo": 57,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，陣列 A 的每個元素為 32 位元整數、占 4 Bytes，連續儲存且索引從 0 開始。s0 已保存 A[0] 的位址。若要把 A[3] 讀入 t0，應使用哪條指令？假設陣列存取有效。",
       "options": [
         "lw t0, 3(s0)",
@@ -2375,8 +2434,9 @@
         "lw t0, 16(s0)"
       ],
       "answer": 2,
-      "explanation": "A 的每個元素 4 Bytes，A[3] 位址＝A[0]＋3×4＝s0＋12；要「讀入」 t0，使用 lw t0, 12(s0)。",
-      "disputed": false
+      "explanation": "A[3] 相對 A[0] 的位移是 3×4＝12 Bytes。lw 的目的暫存器為 t0，因此應使用 lw t0, 12(s0)。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-58",
@@ -2384,7 +2444,7 @@
       "originalNo": 58,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RARS 的 RV32 模式中，標籤 A 的位址為 0x10010000，A 的第一個 32 位元元素值為 28。執行虛擬指令 la s0, A 後，s0 保存的內容為何？",
       "options": [
         "十進位資料值 28",
@@ -2393,8 +2453,9 @@
         "字元 A 的編碼"
       ],
       "answer": 1,
-      "explanation": "la（load address）把標籤 A 的位址放進 s0，因此內容是 0x10010000，不是 A[0] 的數值 28。",
-      "disputed": false
+      "explanation": "la（Load Address）取得標籤的位址，而非讀取該位址中的資料。因此 s0 保存 0x10010000；若要取得元素值 28，還需透過 lw 讀取。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-59",
@@ -2402,7 +2463,7 @@
       "originalNo": 59,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RARS 的資料區中宣告 A: .word 6, 9, 12。下列哪一項正確描述此宣告的資料內容？",
       "options": [
         "三筆各 1 位元組的資料，值依序為 6、9、12",
@@ -2411,8 +2472,9 @@
         "三筆各 32 位元的連續資料，值依序為 6、9、12"
       ],
       "answer": 3,
-      "explanation": ".word 6, 9, 12 定義三個連續 Word；在 RV32 模式下每個 32 bits／4 Bytes，不會執行加法或載入指令。",
-      "disputed": false
+      "explanation": ".word 依序配置並初始化 32 位元 Word，因此這裡建立三筆連續的 32 位元資料，值為 6、9、12，而非三個單一位元組或可執行指令。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-60",
@@ -2420,7 +2482,7 @@
       "originalNo": 60,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，s0 已保存某 32 位元記憶體資料的位址，該資料初值為 11。依序執行下列全部指令後，t0 與該記憶體資料的十進位值依序為何？假設讀取成功，期間沒有其他寫入。",
       "options": [
         "16、11",
@@ -2429,8 +2491,10 @@
         "11、11"
       ],
       "answer": 0,
-      "explanation": "先 lw：t0＝11；再 addi：t0＝11＋5＝16。沒有 sw，所以記憶體仍維持 11。",
-      "disputed": false
+      "explanation": "lw 先把 11 讀入 t0，addi 再把 t0 改成 16。程式沒有執行 sw，因此記憶體資料仍為 11；載入後的暫存器值不是會自動回寫的記憶體參照。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "lw t0, 0(s0)\naddi t0, t0, 5"
     },
     {
       "id": "cpu-61",
@@ -2438,7 +2502,7 @@
       "originalNo": 61,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，s0 與 s1 分別保存兩個互不重疊、以 4 Bytes 對齊且可正常存取的 32 位元資料位置 A、B 的位址。若要將 A 的資料複製到 B，並保留 A、s0、s1，哪一組指令可對任意 A、B 及 t0 初始內容正確完成工作？允許改寫 t0。",
       "options": [
         "lw t0, 0(s1)\nsw t0, 0(s0)",
@@ -2447,8 +2511,9 @@
         "lw t0, 0(s0)\nsw t0, 0(s1)"
       ],
       "answer": 3,
-      "explanation": "資料從 A 複製到 B：先 lw t0, 0(s0) 取出 A；再 sw t0, 0(s1) 寫入 B。s0、s1 與 A 都保持不變。",
-      "disputed": false
+      "explanation": "先用 lw t0, 0(s0) 讀取 A 的資料，再用 sw t0, 0(s1) 寫入 B。這兩個步驟不會改寫 A 或兩個基底暫存器，且不依賴 t0 的初值。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-62",
@@ -2456,7 +2521,7 @@
       "originalNo": 62,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，陣列 A 的元素均為 32 位元整數、每個占 4 Bytes，索引從 0 開始，初值為 {14, 9, 0}。s0 已保存 A[0] 的位址。依序執行下列全部指令後，A[2] 的十進位值為何？假設所有存取成功。",
       "options": [
         "0",
@@ -2465,8 +2530,10 @@
         "9"
       ],
       "answer": 1,
-      "explanation": "t0＝A[0]＝14，t1＝A[1]＝9；t2＝14＋9＝23；sw t2, 8(s0) 寫入 A[2]（位移 2×4）。",
-      "disputed": false
+      "explanation": "兩條 lw 分別取得 A[0]＝14 與 A[1]＝9，add 得到 23。最後 sw 將 23 寫入相對基底 8 Bytes 的位置，也就是 A[2]。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "lw t0, 0(s0)\nlw t1, 4(s0)\nadd t2, t0, t1\nsw t2, 8(s0)"
     },
     {
       "id": "cpu-63",
@@ -2474,7 +2541,7 @@
       "originalNo": 63,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，s0＝4096，保存 32 位元整數陣列 A 的起始位址。A 的每個元素占 4 Bytes、索引從 0 開始，內容為 {4, 8, 12, 16, 20}；t0＝3，代表索引。依序執行下列全部指令後，t1、t2 的十進位值依序為何？假設存取成功。",
       "options": [
         "4108、16",
@@ -2483,8 +2550,10 @@
         "12、16"
       ],
       "answer": 0,
-      "explanation": "索引 t0＝3。slli t1,t0,2 得位元組偏移 12；再加 s0＝4096 得位址 4108；lw 得 A[3]＝16。",
-      "disputed": false
+      "explanation": "slli 將索引 3 乘以 4，得到位元組位移 12；加上基底後 t1＝4096＋12＝4108。此位址是 A[3]，故 t2＝16。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "slli t1, t0, 2\nadd t1, s0, t1\nlw t2, 0(t1)"
     },
     {
       "id": "cpu-64",
@@ -2492,7 +2561,7 @@
       "originalNo": 64,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RARS 中，s0 已保存目標記憶體位置的位址，t0＝45，且 sw t0, 0(s0) 已成功執行。若要直接驗證記憶體確實被寫入 45，最適合進行哪項觀察？",
       "options": [
         "只檢查 t0 是否仍為 45",
@@ -2501,8 +2570,9 @@
         "檢查 Data Segment／Memory View 中 s0 所指位址的 Word 內容"
       ],
       "answer": 3,
-      "explanation": "要驗證 store 是否生效，應在 RARS 的 Data Segment／Memory View 觀察 s0 指定地址的 Word＝45，而不只看暫存器。",
-      "disputed": false
+      "explanation": "直接檢查 Data Segment／Memory View 中目標位址的 Word 內容，才能確認寫入結果。僅看到 t0＝45，只能證明來源暫存器的值，不能單獨證明目標記憶體已更新。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-65",
@@ -2510,7 +2580,7 @@
       "originalNo": 65,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，s0＝5000。十進位位址 5000 與 5004 起始的兩筆 32 位元資料分別為 5、15。依序執行下列全部指令後，t0、t1、s0 的十進位值依序為何？假設所有存取成功，期間記憶體資料不變。",
       "options": [
         "5、5、5004",
@@ -2519,8 +2589,10 @@
         "5、15、5000"
       ],
       "answer": 1,
-      "explanation": "第一行 t0＝Mem[5000]＝5；第二行 s0＝5004；第三行 t1＝Mem[5004]＝15，所以 (t0,t1,s0)＝(5,15,5004)。",
-      "disputed": false
+      "explanation": "第一條從位址 5000 取得 5。第二條明確把基底 s0 改成 5004，因此第三條即使仍使用位移量 0，也改為讀取位址 5004 的資料 15。最後 s0＝5004。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "lw t0, 0(s0)\naddi s0, s0, 4\nlw t1, 0(s0)"
     },
     {
       "id": "cpu-66",
@@ -2528,7 +2600,7 @@
       "originalNo": 66,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，若要在 x5 的有號整數值大於或等於 x6 時跳到標籤 Target，且在 x5 小於 x6 時繼續執行下一條指令，應使用哪一條分支指令？",
       "options": [
         "beq x5, x6, Target",
@@ -2537,8 +2609,9 @@
         "bne x5, x6, Target"
       ],
       "answer": 2,
-      "explanation": "bge rs1, rs2, Target 在有號 rs1≥rs2 時跳轉，正符合 x5≥x6 的條件。",
-      "disputed": false
+      "explanation": "bge rs1, rs2, Target 以有號整數比較兩個來源，在 rs1 大於或等於 rs2 時跳轉。等於的情況也包含在內，與 blt 的嚴格小於條件不同。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-67",
@@ -2546,7 +2619,7 @@
       "originalNo": 67,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，x5 的 32 位元內容為 0xFFFFFFFF，x6 為 0x00000001。執行 blt x5, x6, Target 時，下列判斷何者正確？",
       "options": [
         "分支成立，因為 blt 將兩者解讀為 −1 與 1",
@@ -2555,8 +2628,9 @@
         "分支不成立，因為 blt 只檢查兩個暫存器是否相等"
       ],
       "answer": 0,
-      "explanation": "blt 是有號比較。32 位元 0xFFFFFFFF 解讀為 −1，0x00000001＝1；−1＜1，所以分支成立。",
-      "disputed": false
+      "explanation": "blt 採有號比較。32 位元二補數的 0xFFFFFFFF 代表 −1，0x00000001 代表 1，因為 −1＜1，所以分支成立並跳到 Target；不能把兩者直接當無號整數比較。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-68",
@@ -2564,7 +2638,7 @@
       "originalNo": 68,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，每條指令均為 4 Bytes。x5＝x6＝6，標籤 Target 的位址為 0x2018。分別從 PC＝0x2000 的相同初始狀態執行 beq x5, x6, Target 與 bne x5, x6, Target，兩者執行後的下一個 PC 依序為何？不考慮例外。",
       "options": [
         "0x2004、0x2018",
@@ -2573,8 +2647,9 @@
         "0x2018、0x2004"
       ],
       "answer": 3,
-      "explanation": "兩值相等。beq 條件成立 → PC＝Target＝0x2018；bne 不成立 → 順序下一指令 PC＝0x2000＋4＝0x2004。",
-      "disputed": false
+      "explanation": "兩個來源值相等，所以 beq 成立，下一個 PC 為目標位址 0x2018；bne 不成立，下一個 PC 為目前 PC＋4＝0x2004。這是兩次獨立比較，並非連續執行兩條分支。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-69",
@@ -2582,7 +2657,7 @@
       "originalNo": 69,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RISC-V 組合語言程式碼中，某條指令前寫有 Loop:。關於這個標籤本身，下列敘述何者正確？",
       "options": [
         "它是一個執行時自動遞增的整數變數",
@@ -2591,8 +2666,9 @@
         "它本身是一條占用 4 Bytes 的無條件跳躍指令"
       ],
       "answer": 1,
-      "explanation": "Loop: 只是對所在指令位址命名，供分支或跳躍引用；標籤本身不會自動執行或占一條機器指令。",
-      "disputed": false
+      "explanation": "程式碼標籤是讓組譯器識別某個指令位置的符號名稱，標籤本身不是可執行指令，也不因這個名稱而額外占用一條指令的空間。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-70",
@@ -2600,7 +2676,7 @@
       "originalNo": 70,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "某 RV32I 程式的分支指令原位於 0x1040，目標標籤位於 0x1060。若整段程式一同搬移，使該分支與目標分別位於 0x3040、0x3060，且相對排列不變，PC 相對分支的位元組位移量如何變化？假設搬移後可正常執行。",
       "options": [
         "由 ＋32 Bytes 變成 ＋8,224 Bytes",
@@ -2609,8 +2685,9 @@
         "搬移前後都為 ＋28 Bytes"
       ],
       "answer": 2,
-      "explanation": "PC 相對位移＝目標位址−分支位址。原：0x1060−0x1040＝0x20＝32 Bytes；新：0x3060−0x3040 同樣是 32。",
-      "disputed": false
+      "explanation": "位移量＝目標位址−分支指令本身的位址。搬移前為 0x1060−0x1040＝0x20＝32 Bytes；搬移後為 0x3060−0x3040＝32 Bytes，兩者相同。",
+      "disputed": false,
+      "teacherVerified": true
     },
     {
       "id": "cpu-71",
@@ -2618,7 +2695,7 @@
       "originalNo": 71,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，i、j、f、g、h 分別存於 x22、x23、x19、x20、x21。要對所有不溢位的輸入實作 if (i == j) f = g + h;，且 i 不等於 j 時保留 f 原值，下列空格應填哪條指令？",
       "options": [
         "beq x22, x23, Exit",
@@ -2627,8 +2704,10 @@
         "bne x22, x23, Exit"
       ],
       "answer": 3,
-      "explanation": "要求 i==j 才執行加法，所以相反條件 i!=j 應直接跳 Exit。bne x22,x23,Exit 可跳過 add 保留 f 原值。",
-      "disputed": false
+      "explanation": "要只在 i＝j 時執行加法，可以在 i≠j 時以 bne 跳到 Exit，略過加法。若使用 beq，則會在相等時反而跳過，與要求相反。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "________\nadd x19, x20, x21\nExit: nop"
     },
     {
       "id": "cpu-72",
@@ -2636,7 +2715,7 @@
       "originalNo": 72,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "下列 RV32I 程式用來在兩條路徑中選擇一條，End 處只執行 nop。中間的 j End 主要有何作用？",
       "options": [
         "避免相等路徑執行後繼續落入 Else，將 x7 再改為 2",
@@ -2645,8 +2724,10 @@
         "使最前面的 bne 改為在相等時跳轉"
       ],
       "answer": 0,
-      "explanation": "當 x5==x6 時，bne 不跳，設定 x7＝1；需要 j End 跳過 Else，否則還會執行 x7＝2，把結果覆寫。",
-      "disputed": false
+      "explanation": "當 x5＝x6 時，程式先將 x7 設成 1，再以 j End 跳過 Else 區塊。若缺少這個跳躍，就會繼續落入 Else，把 x7 改成 2，造成兩個區塊都執行。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "bne x5, x6, Else\naddi x7, x0, 1\nj End\nElse: addi x7, x0, 2\nEnd: nop"
     },
     {
       "id": "cpu-73",
@@ -2654,7 +2735,7 @@
       "originalNo": 73,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，從第一條開始執行下列完整程式，抵達 Exit 時停止追蹤。迴圈內的 addi x5, x5, 1 與 bge x5, x6, Exit 各執行幾次？",
       "options": [
         "addi 3 次，bge 3 次",
@@ -2663,8 +2744,10 @@
         "addi 4 次，bge 5 次"
       ],
       "answer": 1,
-      "explanation": "檢查 x5＝1、2、3 時 bge 都不成立，分別做 3 次 x5＋1；第 4 次檢查 x5＝4，bge 成立後退出，所以 bge 4 次。",
-      "disputed": false
+      "explanation": "x5 依序在 1、2、3 時通過條件檢查並加 1，共更新 3 次。當 x5＝4 時仍須再執行一次 bge，這次成立後離開，因此 bge 總共執行 4 次。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "addi x5, x0, 1\naddi x6, x0, 4\nLoop: bge x5, x6, Exit\naddi x5, x5, 1\nj Loop\nExit: nop"
     },
     {
       "id": "cpu-74",
@@ -2672,7 +2755,7 @@
       "originalNo": 74,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，陣列 save 的元素皆為連續儲存的 32 位元整數，每個占 4 Bytes、索引從 0 開始，內容為 {7, 7, 7, 9}。執行前 x22＝0（索引 i）、x24＝7（比較值 k），x25 已保存 save[0] 位址。執行下列程式至 Exit 時，x22 的值與 lw 的執行次數依序為何？假設所有存取成功，陣列內容不變。",
       "options": [
         "3、4 次",
@@ -2681,8 +2764,10 @@
         "4、5 次"
       ],
       "answer": 0,
-      "explanation": "索引 i＝0、1、2 時依序讀到 7，每次先做 lw 再令 i＋1；i＝3 時第 4 次 lw 讀到 9，bne 跳出且 i 不再增加。結果 i＝3、lw 4 次。",
-      "disputed": false
+      "explanation": "索引 0、1、2 讀到的值都是 7，分支不成立，索引各加 1。索引 3 讀到 9 時，bne 成立並離開，未再增加索引。因此 x22＝3，lw 共執行 4 次。",
+      "disputed": false,
+      "teacherVerified": true,
+      "code": "Loop: slli x10, x22, 2\nadd x10, x10, x25\nlw x9, 0(x10)\nbne x9, x24, Exit\naddi x22, x22, 1\nj Loop\nExit: nop"
     },
     {
       "id": "cpu-75",
@@ -2690,7 +2775,7 @@
       "originalNo": 75,
       "must": false,
       "chapter": "計算機組織 / RISC-V",
-      "source": "計算機組織 × RISC-V 期中考練習",
+      "source": "老師原始期中考練習－正式解答（2026-10-30）",
       "question": "在 RV32I 中，虛擬指令 j Loop 會無條件跳到 Loop，且不保留可用的返回位址。它通常對應下列哪條基本指令？",
       "options": [
         "jal x1, Loop",
@@ -2699,10 +2784,11 @@
         "addi x0, x0, 0"
       ],
       "answer": 2,
-      "explanation": "無條件 j Loop 是常見的偽指令，通常展開為 jal x0, Loop；目的暫存器 x0 丟棄返回位址。",
-      "disputed": false
+      "explanation": "j Loop 對應 jal x0, Loop。jal 的連結結果寫向 x0 而被捨棄，因此完成無條件 PC 相對跳躍，又不改寫一般暫存器來保存返回位址。",
+      "disputed": false,
+      "teacherVerified": true
     }
   ],
-  "version": "2026-10-30",
-  "note": "原始兩份75題講義；廣域網路原題庫第15與18題具有原答案疑義，仍依原題庫標記計分。"
+  "version": "2026-10-31-v2",
+  "note": "計算機概論 75 題依老師提供之正式解答校對題目、選項、答案與解析，補回指令區塊；廣域網路原題庫有兩題答案疑義，仍沿用原題庫標記。"
 }
