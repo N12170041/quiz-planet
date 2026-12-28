@@ -1,154 +1,29 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#13142e">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
-  <link rel="apple-touch-icon" href="assets/icon-192.png">
-  <meta name="description" content="CC 刷題星球：廣域網路與計算機概論 75 題隨機練習，必考題標記、即時批改與錯題解析。電腦手機都能刷題。">
-  <title>CC 刷題星球 v2｜75 題知識冒險</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="questions.js" defer></script>
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <audio id="bgMusic" src="assets/water-fluid.mp3" preload="none" loop playsinline></audio>
-  <div class="starfield" aria-hidden="true"></div>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <button class="brand" id="brandHome" type="button" aria-label="返回首頁">
-        <span class="brand-mark">✦</span><span>CC <b>刷題星球</b></span>
-      </button>
-      <div class="topbar-right">
-        <span class="header-caption" id="headerCaption">你的知識冒險基地</span>
-        <div class="music-settings">
-          <button type="button" id="musicToggle" class="music-btn" aria-pressed="false" title="播放／暫停背景音樂">♪ <span id="musicLabel">播放音樂</span></button>
-          <input type="range" id="volumeControl" min="0" max="70" step="5" value="30" aria-label="音樂音量" title="調整音量">
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section id="homeView" class="view home-view active" aria-labelledby="heroTitle">
-      <div class="hero-wrap">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="pulse-dot"></span> CC STUDY MISSION · LEVEL UP</div>
-          <h1 id="heroTitle">讓知識變成<br><span class="text-gradient">你的超能力！</span></h1>
-          <p class="hero-subtitle">歡迎登陸 <strong>CC 刷題星球</strong>。今天不只是考試練習，而是一場找出弱點、累積實力的星際冒險。</p>
-          <div class="hero-actions">
-            <button class="btn btn-primary btn-xl" id="startExplore" type="button">🚀 啟動知識冒險 <span class="btn-arrow">→</span></button>
-            <button class="btn btn-ghost" id="continueBtn" type="button" hidden>↪ 繼續上次進度</button>
-          </div>
-          <div class="quick-stats"><span>✦ 2 大科目</span><span>✦ 各 75 題</span><span>✦ 隨機題序</span><span>✦ 即時解析</span></div>
-        </div>
-        <div class="hero-visual">
-          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
-          <button id="planetButton" type="button" class="planet-button" aria-label="點擊知識星球獲得鼓勵">
-            <span class="planet-halo"></span><span class="planet-body"><span class="planet-shine"></span><span class="planet-crater crater-a"></span><span class="planet-crater crater-b"></span><span class="planet-face"><span>•ᴗ•</span></span></span>
-          </button>
-          <span class="orbit-bubble bubble-one" aria-hidden="true">75<br><small>題</small></span>
-          <span class="orbit-bubble bubble-two" aria-hidden="true">✎<small>練習</small></span>
-          <span class="orbit-bubble bubble-three" aria-hidden="true">★<small>升級</small></span>
-          <div class="planet-note" id="planetNote" aria-live="polite">點點星球，收集一點勇氣 ✨</div>
-        </div>
-      </div>
-      <div class="feature-strip">
-        <div><span class="feature-emoji">🎲</span><strong>題目雙重洗牌</strong><small>題序、選項每次都不同</small></div>
-        <div><span class="feature-emoji">🧠</span><strong>不怕答錯</strong><small>錯題附解析，學會才重要</small></div>
-        <div><span class="feature-emoji">📱</span><strong>隨時隨地</strong><small>電腦、手機輕鬆刷題</small></div>
-      </div>
-    </section>
-
-    <section id="subjectsView" class="view subjects-view" aria-labelledby="subjectsTitle">
-      <div class="content-wrap">
-        <button class="back-link" id="subjectsBack" type="button">← 返回冒險首頁</button>
-        <div class="section-heading"><span class="eyebrow dark-eyebrow">CHOOSE YOUR GALAXY</span><h2 id="subjectsTitle">選一座知識星系，出發！</h2><p>每科 75 題 · 自動混合題目與選項，模擬真正考試的感覺。</p></div>
-        <div class="subject-grid">
-          <button class="subject-card network-card" type="button" data-start="network">
-            <span class="subject-illustration" aria-hidden="true">🌐</span>
-            <span class="subject-label">GALAXY 01</span>
-            <strong>廣域網路</strong>
-            <span class="subject-desc">Ch01～Ch06｜網路概念、資料通訊、網路設備、區域網路、廣域網路及無線通訊</span>
-            <span class="subject-pills"><span>75 題</span><span>前 25 題 ※必考</span></span>
-            <span class="subject-cta">開始挑戰 <span>↗</span></span>
-            <span class="personal-best" id="networkBest"></span>
-          </button>
-          <button class="subject-card cpu-card" type="button" data-start="computer">
-            <span class="subject-illustration" aria-hidden="true">💻</span>
-            <span class="subject-label">GALAXY 02</span>
-            <strong>計算機概論</strong>
-            <span class="subject-desc">計算機組織 × RISC-V｜CPU、效能、二進位、暫存器、記憶體與組合語言</span>
-            <span class="subject-pills"><span>75 題</span><span>公式與程式題</span></span>
-            <span class="subject-cta">開始挑戰 <span>↗</span></span>
-            <span class="personal-best" id="computerBest"></span>
-          </button>
-        </div>
-        <div class="hint-card"><span>💡</span><p>答題過程會自動儲存在這台裝置的瀏覽器。中途離開，也能回首頁繼續。網路課原題庫有兩題答案疑義，沿用原題庫答案計分，並於解析特別註明。</p></div>
-      </div>
-    </section>
-
-    <section id="quizView" class="view quiz-view" aria-labelledby="quizTitle">
-      <div class="quiz-banner">
-        <div class="quiz-banner-inner">
-          <div class="quiz-top-actions">
-            <button class="back-link back-link-light" id="backSubjects" type="button">← 返回選科目</button>
-            <button class="restart-link" id="restartTop" type="button">⟳ 重新隨機刷題</button>
-          </div>
-          <div class="quiz-banner-row">
-            <div><span class="eyebrow">YOUR QUIZ ADVENTURE</span><h2 id="quizTitle">廣域網路 · 75 題挑戰</h2><p id="quizSubtitle">一道一道累積實力，提交後馬上知道成果！</p></div>
-            <div class="quiz-progress-card"><b id="progressNumber">0<small> / 75</small></b><span id="progressStatus">已作答</span><div class="meter"><span id="progressBar"></span></div></div>
-          </div>
-        </div>
-      </div>
-      <div class="quiz-layout">
-        <aside class="quiz-sidebar" aria-label="答題導覽">
-          <div class="sidebar-card">
-            <div class="sidebar-head"><strong id="navigatorTitle">答題導航</strong><span>75 格</span></div>
-            <p class="sidebar-description" id="navigatorHint">點擊題號，快速跳到題目。</p>
-            <div id="numberGrid" class="number-grid"></div>
-            <div class="legend" id="navigatorLegend"><span><i class="legend-dot answered"></i>已作答</span><span><i class="legend-dot unanswered"></i>未作答</span></div>
-            <button id="jumpUnanswered" type="button" class="sidebar-action">↓ 找下一題未答</button>
-          </div>
-        </aside>
-        <div class="quiz-content">
-          <div id="scoreBoard" class="score-board" hidden aria-live="polite"></div>
-          <div class="question-intro" id="questionIntro"><strong>準備好就開始吧！</strong><span>選好答案後往下作答；提交前不會透露正解。</span></div>
-          <form id="quizForm" autocomplete="off">
-            <div id="questionList" class="question-list"></div>
-            <div id="submitArea" class="submit-area">
-              <div class="submit-icon">🏁</div>
-              <h3>準備好交出你的冒險成果了嗎？</h3>
-              <p id="submitHint">還有 75 題尚未作答。未作答會計為錯誤。</p>
-              <button type="submit" class="btn btn-primary btn-xl submit-btn">📨 提交答案 · 立即批改</button>
-              <small>提交後會鎖定本次答案，並公布答對、答錯與各題解析。</small>
-            </div>
-          </form>
-          <div id="afterActions" class="after-actions" hidden>
-            <button type="button" id="reviewWrong" class="btn btn-outline">↘ 查看第一題錯題</button>
-            <button type="button" id="restartBottom" class="btn btn-primary">⟳ 重新隨機刷題</button>
-            <button type="button" id="backSubjectsBottom" class="btn btn-outline">← 返回選科目</button>
-          </div>
-        </div>
-      </div>
-      <button type="button" class="mobile-nav-trigger" id="mobileNavTrigger" aria-expanded="false" aria-controls="mobileNavigator"><span>▦ 題號導覽</span><b id="mobileNavSummary">0 / 75</b></button>
-      <div id="mobileNavigator" class="mobile-navigator" hidden>
-        <div class="nav-overlay" id="mobileNavOverlay"></div>
-        <div class="nav-sheet" role="dialog" aria-modal="true" aria-labelledby="mobileNavTitle">
-          <div class="nav-sheet-head"><div><small>QUESTION MAP</small><h3 id="mobileNavTitle">75 題快速導覽</h3></div><button type="button" id="mobileNavClose" class="close-nav" aria-label="關閉答題導覽">×</button></div>
-          <p class="nav-sheet-hint" id="mobileNavHint">點選題號即能跳轉。</p>
-          <div id="mobileNumberGrid" class="number-grid mobile-number-grid"></div>
-          <div id="mobileLegend" class="legend"><span><i class="legend-dot answered"></i>已作答</span><span><i class="legend-dot unanswered"></i>未作答</span></div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><span>✦ CC 刷題星球 · 用練習累積超能力</span><span>背景音樂：Water Fluid【水的流動】 · Free Music Studio 免費音樂庫</span></footer>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
-</body>
-</html>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CC 刷題星球 2.0</title><style>
+*{box-sizing:border-box}body{margin:0;color:#eef1ff;background:radial-gradient(ellipse at 80% 0,#34316b,transparent 50%),#101329;font:16px/1.6 system-ui,sans-serif;min-height:100vh}main{max-width:760px;margin:auto;padding:24px 16px}header{color:#b9b5ff;font-weight:bold;letter-spacing:2px}section{background:#1b2040;border:1px solid #424976;border-radius:24px;padding:clamp(18px,5vw,36px);margin-top:20px;box-shadow:0 15px 45px #0003}h1{font-size:clamp(28px,6vw,44px);line-height:1.2}h2{font-size:clamp(20px,4vw,27px)}button{font:inherit;color:inherit;background:#343b64;border:1px solid #626b99;border-radius:14px;padding:14px 18px;cursor:pointer;min-height:48px}button:hover:not(:disabled){background:#495482}button:focus-visible{outline:3px solid #c5b6ff}button:disabled{cursor:default}.primary{background:#6552c7;border-color:#998aff}.options{display:grid;gap:12px}.options button{text-align:left;white-space:normal}.good{background:#185a49!important;border-color:#58d6a5!important}.bad{background:#79334c!important;border-color:#ff91a7!important}.muted{color:#b5bedf}.bar{height:9px;background:#343b64;border-radius:10px;overflow:hidden}.bar div{height:100%;background:#a79aff;transition:width .25s}.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}.planet{font-size:76px;text-align:center;filter:drop-shadow(0 0 22px #8b77ff);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}.review{border-top:1px solid #424976;padding:12px 0}footer{text-align:center;color:#b5bedf;font-size:13px;margin-top:20px}[hidden]{display:none!important}</style><main><header>✦ CC QUIZ PLANET / 02</header><section id="home"><div class="planet">🪐</div><h1>廣域網路<br>期末考特訓站</h1><p class="muted">25 題完整題庫 · 題序與選項雙重洗牌 · 老師答案優先</p><p id="best"></p><div class="row"><button class="primary" id="start">🚀 開始全題挑戰</button><button id="retryHome" hidden>錯題特訓</button></div></section><section id="quiz" hidden><div class="row"><span id="progress"></span><span id="score"></span></div><div class="bar"><div id="fill"></div></div><p class="muted" id="origin"></p><h2 id="question"></h2><div class="options" id="options"></div><p id="feedback" role="status" aria-live="polite"></p><div class="row"><button id="quit">返回首頁</button><button class="primary" id="next" disabled>下一題 →</button></div></section><section id="result" hidden><h1>🏁 挑戰完成</h1><h2 id="total"></h2><p id="summary"></p><div class="row"><button class="primary" id="again">重新洗牌挑戰</button><button id="retry">錯題特訓</button><button id="back">首頁</button></div><h2>錯題回顧</h2><div id="review"></div></section><footer>題庫來源：明新科技大學 廣域網路期末考試題｜離線可用</footer></main><script>
+const raw=[
+[1,'下列何者為明新科技大學的網址：www.must.____.tw',['net','edu','com','gov'],1],
+[3,'網際網路採用哪種通信協定',['IPX','POP3','TCP/IP','X.25'],2],
+[5,'全球資訊網採用哪種通信協定',['BASIC','Java','HTTP','HTML'],2],
+[7,'翻譯網域名稱為何者的功能',['TCP','SSL','IP','DNS'],3],
+[9,'何服務無須在伺服端執行',['ASP.NET','JavaScript','JSP','PHP'],1],
+[11,'何者為視訊會議軟體',['Chrome','IG','Zoom','PowerPoint'],2],
+[13,'Google 地圖屬於哪種雲端運算',['公有雲','私有雲','混和雲','社群雲'],0],
+[15,'何者為資料在在多台電腦同步運算',['雲端運算','邊緣運算','集中運算','平行運算'],3],
+[17,'物件連上網路進行識別與溝通並促進自動化的技術為何者',['AI','機器學習','雲端服務','物聯網'],3],
+[19,'Google Cloud Run 屬於哪種雲端的即時服務',['設施','平台','軟體','數據'],1],
+[21,'IPv4（如 192.168.5.7）採用幾位元表示位址',['32','64','128','256'],0],
+[23,'群播為哪個網路等級',['Class A','Class B','Class C','Class D'],3],
+[25,'IP 位址使用率不佳的原因為何',['位址太長','等級化','子網路','CIDR'],2],
+[27,'何者不是網路位置轉譯（NAT）的優點',['具有通透性','方便加密協定','隱藏主機避免入侵','舒緩 IP 不足'],1],
+[29,'IPv6 位址有幾位元',['32','64','128','256'],1],
+[31,'何者僅支援 IPv4 但不支援 IPv6',['Global Unicast','Anycast','相容位址','對映位址'],3],
+[33,'哪個通信協定具有流量控制的功能',['UDP','TCP','ARP','ICMP'],1],
+[35,'傳輸層是以何者作為定址',['實體位址','IP 位址','網域名稱','通訊埠'],3],
+[37,'TCP 協定如何進行流量控制',['關閉視窗','傳送視窗','接收視窗','緩衝區域'],2],
+[39,'DNS 採用什麼表示網路的網域或主機',['IP 位址','FQDN','MAC 位址','通訊埠'],1],
+[41,'哪種方式查詢不到 IP 位址會回覆參考位址',['遞迴查詢','反覆查詢','轉送查詢','參考查詢'],1],
+[43,'DHCP 伺服器會在哪個階段送出 DHCP Offer',['確認階段','選擇階段','提供階段','要求階段'],2],
+[45,'網路上受管理的設備指的是',['代理者','管理者','MIB','RMON'],0],
+[47,'當代理者發生異常時使用哪個 SNMP 指令回應給管理者',['GetRequest','GetResponse','GetRequest','Trap'],3],
+[49,'哪種手段會透過電子郵件誘騙使用者提供資訊',['電腦病毒','間諜軟體','特洛伊木馬','網路釣魚'],3]];
+const $=id=>document.getElementById(id), bank=raw.map(([id,q,o,a])=>({id,q,o,a}));function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}let deck=[],i=0,correct=0,wrong=[],answered=false,previous=[];function load(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}previous=load('ccWANwrong',[]);function show(id){for(const x of ['home','quiz','result'])$(x).hidden=x!==id}function home(){show('home');$('best').textContent='全題最高紀錄：'+load('ccWANbest',0)+' / 100';$('retryHome').hidden=!previous.length}function start(ids){deck=shuffle(ids?bank.filter(q=>ids.includes(q.id)):bank);if(!deck.length)return;i=0;correct=0;wrong=[];show('quiz');render()}function render(){answered=false;let q=deck[i];$('progress').textContent=`第 ${i+1} / ${deck.length} 題`;$('score').textContent=`答對 ${correct} 題`;$('fill').style.width=100*i/deck.length+'%';$('origin').textContent='原題號 '+q.id;$('question').textContent=q.q;$('feedback').textContent='';$('next').disabled=true;$('next').textContent=i===deck.length-1?'查看成績 →':'下一題 →';$('options').replaceChildren();let opts=shuffle(q.o.map((t,j)=>({t,j})));opts.forEach((o,k)=>{let b=document.createElement('button');b.textContent='ABCD'[k]+'. '+o.t;b.onclick=()=>{if(answered)return;answered=true;let ok=o.j===q.a;if(ok)correct++;else wrong.push({id:q.id,chosen:o.t});[...$('options').children].forEach((el,n)=>{el.disabled=true;if(opts[n].j===q.a)el.classList.add('good');else if(n===k)el.classList.add('bad')});$('feedback').textContent=(ok?'答對了！':'再接再厲！')+' 老師答案：'+q.o[q.a]+(q.id===29?'（原卷標註 64；標準 IPv6 為 128 位元）':'');$('score').textContent=`答對 ${correct} 題`;$('fill').style.width=100*(i+1)/deck.length+'%';$('next').disabled=false};$('options').append(b)})}function finish(){let s=Math.round(correct/deck.length*100);if(deck.length===25)save('ccWANbest',Math.max(s,load('ccWANbest',0)));previous=wrong.map(w=>w.id);save('ccWANwrong',previous);show('result');$('total').textContent=s+' / 100 分';$('summary').textContent=`答對 ${correct} 題，待複習 ${wrong.length} 題，共 ${deck.length} 題。`;$('retry').hidden=!wrong.length;$('review').replaceChildren();if(!wrong.length)$('review').textContent='全部答對！';for(const w of wrong){let q=bank.find(x=>x.id===w.id),d=document.createElement('div');d.className='review';d.textContent=`原題 ${q.id}：${q.q}｜你的答案：${w.chosen}｜老師答案：${q.o[q.a]}`;$('review').append(d)}}$('start').onclick=$('again').onclick=()=>start();$('retry').onclick=$('retryHome').onclick=()=>start(previous);$('back').onclick=home;$('quit').onclick=()=>{if(confirm('返回首頁將結束本輪挑戰，確定嗎？'))home()};$('next').onclick=()=>{if(!answered)return;if(++i===deck.length)finish();else render()};home();</script></html>
